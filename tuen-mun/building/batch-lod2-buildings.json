@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-810012-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/hong-kong/hong-kong/tuen-mun",
+  "adcode": "810012",
+  "name": "屯门区（黄金海岸 · 屯门市中心 · 青山湾） 4,689 栋开源矢量三维化建筑群",
+  "nameEn": "Tuen Mun District (Gold Coast · Tuen Mun Town Centre · Castle Peak Bay) 4,689 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    113.87575,
+    22.31645,
+    114.06839,
+    22.45
+  ],
+  "buildingCounts": {
+    "lod1Total": 4689,
+    "lod2WithLandmarkCutouts": 4400,
+    "landmarkCutoutsExcluded": 289,
+    "heightInferenceBreakdown": {
+      "osm": 3380,
+      "dsm": 189,
+      "typology": 1120
+    },
+    "maxInferredHeightM": 156.8
+  },
+  "sourceLineage": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 4,800 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-hong-kong-hong-kong",
+      "notes": "100% >100m towers (208) and city-representative landmarks refined to LoD3."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "d923b546c332967a3d4a95da1153a6b8b200a6ae9dd1cb585747b15dc095beb2",
+      "bytes": 10489052,
+      "vertices": 207035,
+      "triangles": 114843,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "7b5f5e74cb3e0d7dbf2e56b1cccb4f7735eb37d64a11054534510d3d7b874e73",
+      "bytes": 17264640,
+      "vertices": 450960,
+      "triangles": 233844,
+      "primitives": 16,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_gold",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_industrial_metal",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_metal_anodized_silver",
+        "mat_led_accent_secondary"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T17:23:37Z"
+}

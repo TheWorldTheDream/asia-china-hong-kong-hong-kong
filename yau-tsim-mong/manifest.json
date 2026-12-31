@@ -1,0 +1,147 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-46c7a40bbdaa",
+  "id": "asia/china/hong-kong/hong-kong/yau-tsim-mong",
+  "adcode": "810005",
+  "name": "油尖旺区（尖沙咀 · 西九文化区 · 环球贸易广场 · 旺角）",
+  "nameEn": "Yau Tsim Mong District (Tsim Sha Tsui · West Kowloon · ICC · Mong Kok)",
+  "description": "油尖旺区（尖沙咀 · 西九文化区 · 环球贸易广场 · 旺角）开源三维数字孪生区块：真实海岸线/水动力地形、PBR 路网、4,756 栋全区建筑及 100% 百米以上超高层与代表性地标 LoD3 精模。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 114.1605,
+    "lat": 22.3032,
+    "altM": 0.0
+  },
+  "bounds": [
+    114.142,
+    22.284,
+    114.19443,
+    22.338
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "油尖旺区（尖沙咀 · 西九文化区 · 环球贸易广场 · 旺角）天际线总览",
+      "lon": 114.1605,
+      "lat": 22.3032,
+      "altM": 460.0,
+      "headingDeg": 35,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "核心街区漫步",
+      "lon": 114.1605,
+      "lat": 22.3032,
+      "altM": 6.5,
+      "headingDeg": 45,
+      "pitchDeg": 4
+    },
+    "drone": {
+      "name": "低空FPV穿越",
+      "lon": 114.1605,
+      "lat": 22.3032,
+      "altM": 125.0,
+      "headingDeg": 60,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "城市主干道巡航",
+      "lon": 114.1605,
+      "lat": 22.3032,
+      "altM": 7.0,
+      "headingDeg": 0,
+      "pitchDeg": -4
+    },
+    "cruise": {
+      "name": "水岸观景巡航",
+      "lon": 114.1605,
+      "lat": 22.3032,
+      "altM": 14.5,
+      "headingDeg": 120,
+      "pitchDeg": 3
+    }
+  },
+  "stats": {
+    "buildingsCount": 4735,
+    "buildingsMidCount": 4443,
+    "landmarkCutouts": 292,
+    "landmarksCount": 290,
+    "landmarkBuildingsCount": 290,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 3179,
+      "dsm": 266,
+      "typology": 1290
+    },
+    "buildingArchetypes": {
+      "academic_campus": 514,
+      "modern_curtain_tower": 1514,
+      "residential_balcony_tower": 1796,
+      "tech_headquarters": 214,
+      "financial_gold_tower": 225,
+      "industrial_depot": 1,
+      "jiangnan_heritage": 179
+    },
+    "maxBuildingHeightM": 484.0,
+    "elevationRangeM": [
+      -0.55,
+      121.28
+    ],
+    "bytes": {
+      "terrainLow": 535144,
+      "terrainMid": 3645952,
+      "water": 916900,
+      "roads": 4397192,
+      "buildingsLow": 9032860,
+      "buildingsMid": 20531944
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 30953,
+      "roads": 66376,
+      "buildingsLow": 97699,
+      "buildingsMid": 277555
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 4,756 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-hong-kong-hong-kong",
+      "notes": "100% >100m towers (139) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

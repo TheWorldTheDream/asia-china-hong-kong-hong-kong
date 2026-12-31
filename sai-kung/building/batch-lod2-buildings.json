@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-810017-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/hong-kong/hong-kong/sai-kung",
+  "adcode": "810017",
+  "name": "西贡区（将军澳新城 · 清水湾 · 西贡海岛） 4,797 栋开源矢量三维化建筑群",
+  "nameEn": "Sai Kung District (Tseung Kwan O New Town · Clear Water Bay · Sai Kung Islands) 4,797 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    114.21885,
+    22.23042,
+    114.445,
+    22.453
+  ],
+  "buildingCounts": {
+    "lod1Total": 4797,
+    "lod2WithLandmarkCutouts": 4433,
+    "landmarkCutoutsExcluded": 364,
+    "heightInferenceBreakdown": {
+      "osm": 3106,
+      "dsm": 716,
+      "typology": 975
+    },
+    "maxInferredHeightM": 214.4
+  },
+  "sourceLineage": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 4,800 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-hong-kong-hong-kong",
+      "notes": "100% >100m towers (331) and city-representative landmarks refined to LoD3."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "d42c00a963ad6beceaa8ef796eb66515b41a44777b2a56ae34c9c72a33e4c534",
+      "bytes": 9954760,
+      "vertices": 196650,
+      "triangles": 108396,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "5843fb9a09cb2002c99ff4327102292758909e7156e75bd08429199911672d82",
+      "bytes": 13830200,
+      "vertices": 362385,
+      "triangles": 183841,
+      "primitives": 16,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_gold",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_industrial_metal",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_metal_anodized_silver",
+        "mat_led_accent_secondary"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T17:23:37Z"
+}

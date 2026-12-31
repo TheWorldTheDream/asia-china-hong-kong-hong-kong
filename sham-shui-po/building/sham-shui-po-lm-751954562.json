@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810006-sham-shui-po-lm-751954562",
+  "slug": "sham-shui-po-lm-751954562",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/sham-shui-po",
+  "adcode": "810006",
+  "name": "怡景閣 Yee King Court",
+  "nameEn": "Yee King Court",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.154093,
+    "lat": 22.340636,
+    "baseAltM": 30.89,
+    "yawDeg": 229.29,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      751954562
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "怡景閣 Yee King Court",
+    "officialNameEn": "Yee King Court",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 100.3,
+    "architecturalHeightM": 105.6,
+    "floors": 27,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "现代高层阳台住宅塔楼（高 105.6m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/751954562",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+      "https://www.skyscrapercenter.com/city/hong-kong"
+    ],
+    "photoReferences": [
+      {
+        "title": "怡景閣 Yee King Court — Architectural & Footprint Verification (way/751954562)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+        "sourceUrl": "https://www.openstreetmap.org/way/751954562",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 怡景閣 Yee King Court at (114.15409°E, 22.34064°N), height 105.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "怡景閣 Yee King Court — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 怡景閣 Yee King Court.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/sham-shui-po-lm-751954562.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/sham-shui-po/landmarks/sham-shui-po-lm-751954562.glb",
+    "sha256": "2bcc3248e4f703f496bb618fb69803ab89679a00e3d950631821b9de9d7b606b",
+    "bytes": 38640,
+    "vertices": 542,
+    "triangles": 358,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_facade_residential_modern",
+      "mat_glass_curtain_sky",
+      "mat_metal_champagne_bronze",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}

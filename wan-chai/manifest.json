@@ -1,0 +1,146 @@
+{
+  "schemaVersion": "theworld.region/v1",
+  "buildId": "v6-fe81ae605ac9",
+  "id": "asia/china/hong-kong/hong-kong/wan-chai",
+  "adcode": "810002",
+  "name": "湾仔区（会展中心 · 铜锣湾 · 跑马地）",
+  "nameEn": "Wan Chai District (HKCEC · Causeway Bay · Happy Valley)",
+  "description": "湾仔区（会展中心 · 铜锣湾 · 跑马地）开源三维数字孪生区块：真实海岸线/水动力地形、PBR 路网、3,259 栋全区建筑及 100% 百米以上超高层与代表性地标 LoD3 精模。",
+  "coordinateSystem": {
+    "frame": "ENU-Y-UP",
+    "units": "meters",
+    "crs": "EPSG:4326",
+    "verticalDatum": "EGM2008 orthometric"
+  },
+  "origin": {
+    "lon": 114.1735,
+    "lat": 22.2808,
+    "altM": 0.0
+  },
+  "bounds": [
+    114.15535,
+    22.247,
+    114.21116,
+    22.296
+  ],
+  "layers": {
+    "terrain": {
+      "low": "terrain/terrain-low.glb",
+      "mid": "terrain/terrain-mid.glb"
+    },
+    "water": "water/water.glb",
+    "roads": "roads/roads.glb",
+    "ambientPaths": "roads/ambient-paths.json",
+    "buildings": {
+      "low": "buildings/low.glb",
+      "mid": "buildings/mid.glb"
+    },
+    "landmarks": "landmarks/registry.json",
+    "buildingProvenance": "building/index.json"
+  },
+  "spawnPoints": {
+    "overview": {
+      "name": "湾仔区（会展中心 · 铜锣湾 · 跑马地）天际线总览",
+      "lon": 114.1735,
+      "lat": 22.2808,
+      "altM": 460.0,
+      "headingDeg": 35,
+      "pitchDeg": -22
+    },
+    "walk": {
+      "name": "核心街区漫步",
+      "lon": 114.1735,
+      "lat": 22.2808,
+      "altM": 6.5,
+      "headingDeg": 45,
+      "pitchDeg": 4
+    },
+    "drone": {
+      "name": "低空FPV穿越",
+      "lon": 114.1735,
+      "lat": 22.2808,
+      "altM": 125.0,
+      "headingDeg": 60,
+      "pitchDeg": -10
+    },
+    "drive": {
+      "name": "城市主干道巡航",
+      "lon": 114.1735,
+      "lat": 22.2808,
+      "altM": 7.0,
+      "headingDeg": 0,
+      "pitchDeg": -4
+    },
+    "cruise": {
+      "name": "水岸观景巡航",
+      "lon": 114.1735,
+      "lat": 22.2808,
+      "altM": 14.5,
+      "headingDeg": 120,
+      "pitchDeg": 3
+    }
+  },
+  "stats": {
+    "buildingsCount": 3256,
+    "buildingsMidCount": 3066,
+    "landmarkCutouts": 190,
+    "landmarksCount": 188,
+    "landmarkBuildingsCount": 188,
+    "unmodeledOver100mCount": 0,
+    "heightSources": {
+      "osm": 1704,
+      "dsm": 79,
+      "typology": 1473
+    },
+    "buildingArchetypes": {
+      "modern_curtain_tower": 989,
+      "residential_balcony_tower": 1079,
+      "tech_headquarters": 184,
+      "academic_campus": 238,
+      "jiangnan_heritage": 390,
+      "financial_gold_tower": 186
+    },
+    "maxBuildingHeightM": 309.0,
+    "elevationRangeM": [
+      -0.55,
+      466.62
+    ],
+    "bytes": {
+      "terrainLow": 535144,
+      "terrainMid": 3645960,
+      "water": 723876,
+      "roads": 3390496,
+      "buildingsLow": 6475332,
+      "buildingsMid": 16589192
+    },
+    "triangles": {
+      "terrainLow": 15470,
+      "terrainMid": 106594,
+      "water": 22793,
+      "roads": 51258,
+      "buildingsLow": 70270,
+      "buildingsMid": 225312
+    }
+  },
+  "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+  "attribution": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,259 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-hong-kong-hong-kong",
+      "notes": "100% >100m towers (152) and city-representative landmarks refined to LoD3."
+    }
+  ]
+}

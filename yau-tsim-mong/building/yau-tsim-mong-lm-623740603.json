@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810005-yau-tsim-mong-lm-623740603",
+  "slug": "yau-tsim-mong-lm-623740603",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/yau-tsim-mong",
+  "adcode": "810005",
+  "name": "油尖旺区精品建筑 (623740603)",
+  "nameEn": "Yau Tsim Mong Urban Landmark (623740603)",
+  "category": "civic_hub",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.165394,
+    "lat": 22.303997,
+    "baseAltM": 2.59,
+    "yawDeg": -101.94,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      623740603
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "油尖旺区精品建筑 (623740603)",
+    "officialNameEn": "Yau Tsim Mong Urban Landmark (623740603)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 9.1,
+    "architecturalHeightM": 9.6,
+    "floors": 2,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "大跨度双曲波浪悬挑屋盖交通/文化枢纽（250.6m × 198.9m × 9.6m）",
+      "四周 0.52m 真三维内凹结构玻璃幕墙柱廊 + 连续法线双曲金属/PTFE 屋面与天际线光带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/623740603",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+      "https://www.skyscrapercenter.com/city/hong-kong"
+    ],
+    "photoReferences": [
+      {
+        "title": "油尖旺区精品建筑 (623740603) — Architectural & Footprint Verification (way/623740603)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+        "sourceUrl": "https://www.openstreetmap.org/way/623740603",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 油尖旺区精品建筑 (623740603) at (114.16539°E, 22.30400°N), height 9.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "油尖旺区精品建筑 (623740603) — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 油尖旺区精品建筑 (623740603).",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/yau-tsim-mong-lm-623740603.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/yau-tsim-mong/landmarks/yau-tsim-mong-lm-623740603.glb",
+    "sha256": "352cc1a89be8961f73ff6ac20dbded8fcd8d58ab87b5c7112e81adc2fffe49a7",
+    "bytes": 165160,
+    "vertices": 3746,
+    "triangles": 2620,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (civic_hub OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}

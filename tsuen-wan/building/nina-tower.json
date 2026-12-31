@@ -1,0 +1,104 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810011-nina-tower",
+  "slug": "nina-tower",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/tsuen-wan",
+  "adcode": "810011",
+  "name": "如心广场双塔连桥",
+  "nameEn": "Nina Tower",
+  "category": "landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.11324,
+    "lat": 22.36863,
+    "baseAltM": 7.49,
+    "yawDeg": -27.4,
+    "cutoutRadiusM": 85.0,
+    "replacesOsmIds": [
+      112284860,
+      112284790,
+      492365420,
+      735393546
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "如心广场双塔连桥",
+    "officialNameEn": "Nina Tower",
+    "architect": "兴业建筑师楼 (Hsin Yieh Architects, 2007)",
+    "structuralHeightM": 301.2,
+    "architecturalHeightM": 320.4,
+    "floors": 80,
+    "structuralSystem": "新界第一高楼双子塔结构（80 层 320.4m 主塔 + 42 层 164m 副塔）+ 第 17 层高空透明玻璃钢桁架连桥 + 海滨商业裙房",
+    "keyFeaturesVerified": [
+      "实测双塔间距与方位角：80 层 320.4m 主塔（含冠顶圆形镂空风洞光环）与 42 层 164.0m 酒店副塔并立于如心商场裙房之上",
+      "第 17 层（高约 77.5m）跨度 30m 的真三维高空透明结构玻璃与斜撑钢桁架观景天桥"
+    ],
+    "nightLighting": {
+      "signature": "主塔冠顶圆形镂空冰蓝光环 + 高空玻璃连桥暖金光带 + 双塔四隅通高金色轮廓灯",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/112284860",
+      "https://commons.wikimedia.org/wiki/Category:Nina_Tower",
+      "https://www.skyscrapercenter.com/building/nina-tower/339"
+    ],
+    "photoReferences": [
+      {
+        "title": "如心广场双塔连桥 — Architectural & Footprint Verification (way/112284860)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Nina_Tower",
+        "sourceUrl": "https://www.openstreetmap.org/way/112284860",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 如心广场双塔连桥 at (114.11324°E, 22.36863°N), height 320.4m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "如心广场双塔连桥 — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/building/nina-tower/339",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 如心广场双塔连桥.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/nina-tower.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/tsuen-wan/landmarks/nina-tower.glb",
+    "sha256": "58299916127e5ba60197e1fbb0c098429b00106db7c9ee70e338a7940746571f",
+    "bytes": 1523032,
+    "vertices": 39128,
+    "triangles": 20882,
+    "primitives": 14,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_gold",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/build_hong-kong_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}

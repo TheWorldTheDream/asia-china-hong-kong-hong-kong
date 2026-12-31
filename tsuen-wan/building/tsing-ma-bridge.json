@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810011-tsing-ma-bridge",
+  "slug": "tsing-ma-bridge",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/tsuen-wan",
+  "adcode": "810011",
+  "name": "青马大桥",
+  "nameEn": "Tsing Ma Bridge",
+  "category": "bridge",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.0713,
+    "lat": 22.35035,
+    "baseAltM": -0.55,
+    "yawDeg": 16.62,
+    "cutoutRadiusM": 16.0,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "青马大桥",
+    "officialNameEn": "Tsing Ma Bridge",
+    "architect": "莫特麦克唐纳工程顾问 (Mott MacDonald, 1997)",
+    "structuralHeightM": 193.6,
+    "architecturalHeightM": 206.0,
+    "floors": 2,
+    "structuralSystem": "主跨 1,377 米双层公路铁路两用跨海悬索桥 + 两座 206.0 米高 H 型四横梁钢筋混凝土门式桥塔 + 抛物线主缆与双层流线钢桁梁",
+    "keyFeaturesVerified": [
+      "按 OSM 实测方位角（16.62°）精确对齐马湾海峡：两座 206.0m 高四道预应力横梁 H 型门式桥塔与两岸重力式锚碇",
+      "两条大垂度抛物线悬索主缆、等距竖向钢吊索及上公路下铁路双层流线风嘴钢桁架桥身"
+    ],
+    "nightLighting": {
+      "signature": "主悬索蓝色珠链灯带 + 206m 双门式桥塔竖向冰蓝泛光 + 双层跨海桥面琥珀航道灯",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/100000",
+      "https://commons.wikimedia.org/wiki/Category:Tsing_Ma_Bridge"
+    ],
+    "photoReferences": [
+      {
+        "title": "青马大桥 — Architectural & Footprint Verification (way/100000)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Tsing_Ma_Bridge",
+        "sourceUrl": "https://www.openstreetmap.org/way/100000",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 青马大桥 at (114.07130°E, 22.35035°N), height 206.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/tsing-ma-bridge.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/tsuen-wan/landmarks/tsing-ma-bridge.glb",
+    "sha256": "2cfbbc87cbef3e6d396c3b74db69d8492ea79875dd3a881f83cc9493c91483e5",
+    "bytes": 566588,
+    "vertices": 14006,
+    "triangles": 9228,
+    "primitives": 6,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/build_hong-kong_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}

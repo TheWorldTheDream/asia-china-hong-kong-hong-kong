@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810001-central-and-western-lm-149378222",
+  "slug": "central-and-western-lm-149378222",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/central-and-western",
+  "adcode": "810001",
+  "name": "信德中心 Shun Tak Centre",
+  "nameEn": "Shun Tak Centre",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.151061,
+    "lat": 22.28807,
+    "baseAltM": 53.87,
+    "yawDeg": 0.0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      149378222
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "信德中心 Shun Tak Centre",
+    "officialNameEn": "Shun Tak Centre",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 148.0,
+    "architecturalHeightM": 155.8,
+    "floors": 40,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 51.8m × 高 155.8m，绝无单侧背向剔除空洞）",
+      "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/relation/149378222",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+      "https://www.skyscrapercenter.com/city/hong-kong"
+    ],
+    "photoReferences": [
+      {
+        "title": "信德中心 Shun Tak Centre — Architectural & Footprint Verification (relation/149378222)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+        "sourceUrl": "https://www.openstreetmap.org/relation/149378222",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 信德中心 Shun Tak Centre at (114.15106°E, 22.28807°N), height 155.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "信德中心 Shun Tak Centre — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 信德中心 Shun Tak Centre.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/central-and-western-lm-149378222.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/central-and-western/landmarks/central-and-western-lm-149378222.glb",
+    "sha256": "4a8b13e65fa0b72a07d2b29afad9eb216b4623b8a82efe8559e0f414d34fb6c3",
+    "bytes": 89876,
+    "vertices": 1536,
+    "triangles": 2150,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_charcoal",
+      "mat_glass_clear_structural",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:26:34Z"
+  }
+}

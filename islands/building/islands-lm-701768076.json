@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810018-islands-lm-701768076",
+  "slug": "islands-lm-701768076",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/islands",
+  "adcode": "810018",
+  "name": "銀朗閣 Ngan Long House",
+  "nameEn": "Ngan Long House",
+  "category": "residential_highrise",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.99506,
+    "lat": 22.265209,
+    "baseAltM": 10.56,
+    "yawDeg": 126.92,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      701768076
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "銀朗閣 Ngan Long House",
+    "officialNameEn": "Ngan Long House",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 45.6,
+    "architecturalHeightM": 48.0,
+    "floors": 12,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "现代高层阳台住宅塔楼（高 48.0m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/701768076",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+      "https://www.skyscrapercenter.com/city/hong-kong"
+    ],
+    "photoReferences": [
+      {
+        "title": "銀朗閣 Ngan Long House — Architectural & Footprint Verification (way/701768076)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+        "sourceUrl": "https://www.openstreetmap.org/way/701768076",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 銀朗閣 Ngan Long House at (113.99506°E, 22.26521°N), height 48.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "銀朗閣 Ngan Long House — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 銀朗閣 Ngan Long House.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/islands-lm-701768076.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/islands/landmarks/islands-lm-701768076.glb",
+    "sha256": "59d89f98510892aaab15386998e7a945e8591a36721a770862ad339e97346e94",
+    "bytes": 35624,
+    "vertices": 462,
+    "triangles": 318,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_facade_residential_modern",
+      "mat_glass_curtain_sky",
+      "mat_metal_anodized_silver",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}

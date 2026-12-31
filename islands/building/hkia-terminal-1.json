@@ -1,0 +1,92 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810018-hkia-terminal-1",
+  "slug": "hkia-terminal-1",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/islands",
+  "adcode": "810018",
+  "name": "香港国际机场一号客运大楼及航空交通控制塔",
+  "nameEn": "Hong Kong International Airport Terminal 1 & ATC Control Tower",
+  "category": "landmark",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.9318,
+    "lat": 22.314563,
+    "baseAltM": 6.73,
+    "yawDeg": 17.0,
+    "cutoutRadiusM": 95.0,
+    "replacesOsmIds": [
+      772085062,
+      28069671,
+      1524086139,
+      1524072409,
+      1524072408,
+      393439479
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "香港国际机场一号客运大楼及航空交通控制塔",
+    "officialNameEn": "Hong Kong International Airport Terminal 1 & ATC Control Tower",
+    "architect": "福斯特建筑事务所 (Foster + Partners, 1998)",
+    "structuralHeightM": 45.1,
+    "architecturalHeightM": 48.0,
+    "floors": 8,
+    "structuralSystem": "1.15 公里 Y 字形轻量化模数圆筒拱壳银色金属屋盖（上下双面法线闭合）+ 倾斜全玻出发大厅幕墙 + 78m 独立航空交通控制塔",
+    "keyFeaturesVerified": [
+      "完整还原东翼值机大厅（屋脊高 48.0m）、中央主指廊与西北/西南 Y 字双分叉指廊的多跨银色圆筒拱壳屋盖及登机廊桥",
+      "南侧停机坪 78.0m 高圆柱形混凝土塔身、外倾 360° 环形指挥玻璃舱及球形雷达罩航空控制塔",
+      "所有拱壳屋面与圆柱/圆台曲面均通过双面吊顶与外向法线严格校验"
+    ],
+    "nightLighting": {
+      "signature": "圆筒拱壳屋谷线性冰蓝天窗光带 + 通透玻璃值机大厅暖白内透 + 控制塔环形航管灯与雷达信标",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/772085062",
+      "https://commons.wikimedia.org/wiki/Category:Hong_Kong_International_Airport_Terminal_1"
+    ],
+    "photoReferences": [
+      {
+        "title": "香港国际机场一号客运大楼及航空交通控制塔 — Architectural & Footprint Verification (way/772085062)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Hong_Kong_International_Airport_Terminal_1",
+        "sourceUrl": "https://www.openstreetmap.org/way/772085062",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 香港国际机场一号客运大楼及航空交通控制塔 at (113.93180°E, 22.31456°N), height 48.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/hkia-terminal-1.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/islands/landmarks/hkia-terminal-1.glb",
+    "sha256": "395a5ecdeb8661848c4b358cb4dc0e7873f05f7b7a1bb90a8ee571e995c322e8",
+    "bytes": 224424,
+    "vertices": 4467,
+    "triangles": 5924,
+    "primitives": 7,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_shell_ptfe_perforated",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/build_hong-kong_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}

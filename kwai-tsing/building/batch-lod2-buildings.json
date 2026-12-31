@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "theworld.building-batch-provenance/v1",
+  "batchId": "cn-810010-osm-dsm-urban-buildings",
+  "tier": "LoD1+LoD2-Batch",
+  "regionId": "asia/china/hong-kong/hong-kong/kwai-tsing",
+  "adcode": "810010",
+  "name": "葵青区（葵涌货柜码头 · 青衣 · 昂船洲大桥） 2,706 栋开源矢量三维化建筑群",
+  "nameEn": "Kwai Tsing District (Kwai Chung Container Terminals · Tsing Yi · Stonecutters Bridge) 2,706 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "bounds": [
+    114.07296,
+    22.31,
+    114.158,
+    22.39139
+  ],
+  "buildingCounts": {
+    "lod1Total": 2706,
+    "lod2WithLandmarkCutouts": 2476,
+    "landmarkCutoutsExcluded": 230,
+    "heightInferenceBreakdown": {
+      "osm": 1276,
+      "dsm": 226,
+      "typology": 1204
+    },
+    "maxInferredHeightM": 174.0
+  },
+  "sourceLineage": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL-1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "notes": "Administrative boundaries, coastlines, roads, waterways, and 2,715 building footprints."
+    },
+    {
+      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
+      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "url": "https://registry.opendata.aws/terrain-tiles/",
+      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+    },
+    {
+      "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
+      "license": "CC-BY-4.0",
+      "url": "https://github.com/TheWorldTheDream/asia-china-hong-kong-hong-kong",
+      "notes": "100% >100m towers (211) and city-representative landmarks refined to LoD3."
+    }
+  ],
+  "artifacts": {
+    "lod1": {
+      "file": "buildings/low.glb",
+      "sha256": "793604c930952f60500a6505885e4614aba4e93f44e869b2066f42ecd12c08ee",
+      "bytes": 6656720,
+      "vertices": 131255,
+      "triangles": 73341,
+      "primitives": 1,
+      "materialSlots": [
+        "buildings_lod1_massing"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    },
+    "lod2": {
+      "file": "buildings/mid.glb",
+      "sha256": "822aaf3e30178873049cf2cf45ccc54df16f260f13bda832176d80eb7b966f91",
+      "bytes": 11607588,
+      "vertices": 302611,
+      "triangles": 158019,
+      "primitives": 16,
+      "materialSlots": [
+        "mat_glass_curtain_sky",
+        "mat_glass_curtain_teal",
+        "mat_glass_curtain_gold",
+        "mat_glass_curtain_charcoal",
+        "mat_facade_office_stone",
+        "mat_facade_residential_balcony",
+        "mat_facade_residential_modern",
+        "mat_facade_residential_warm",
+        "mat_facade_brick_academic",
+        "mat_facade_industrial_metal",
+        "mat_facade_jiangnan_whitewall",
+        "mat_facade_retail_podium",
+        "mat_concrete_architectural",
+        "mat_roof_clay_tile_jiangnan",
+        "mat_metal_anodized_silver",
+        "mat_led_accent_secondary"
+      ],
+      "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+    }
+  },
+  "verifiedAt": "2026-12-31T17:23:37Z"
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810004-southern-lm-1387449498",
+  "slug": "southern-lm-1387449498",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/southern",
+  "adcode": "810004",
+  "name": "第二座 Tower 2",
+  "nameEn": "Tower 2",
+  "category": "skyscraper",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.168325,
+    "lat": 22.246856,
+    "baseAltM": 23.12,
+    "yawDeg": -6.05,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      1387449498
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "第二座 Tower 2",
+    "officialNameEn": "Tower 2",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 115.5,
+    "architecturalHeightM": 121.6,
+    "floors": 31,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "基于 OSM 实测基底（48.4m × 26.7m）与高度（121.6m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
+      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1387449498",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+      "https://www.skyscrapercenter.com/city/hong-kong"
+    ],
+    "photoReferences": [
+      {
+        "title": "第二座 Tower 2 — Architectural & Footprint Verification (way/1387449498)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+        "sourceUrl": "https://www.openstreetmap.org/way/1387449498",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 第二座 Tower 2 at (114.16832°E, 22.24686°N), height 121.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "第二座 Tower 2 — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 第二座 Tower 2.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/southern-lm-1387449498.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/southern/landmarks/southern-lm-1387449498.glb",
+    "sha256": "a385ed0f3a8cb7f69227f6c1ce88f5bd7f83a7b0c57412d6a12b243d80b6c874",
+    "bytes": 217704,
+    "vertices": 5223,
+    "triangles": 2712,
+    "primitives": 12,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_glass_curtain_gold",
+      "mat_glass_clear_structural",
+      "mat_metal_champagne_bronze",
+      "mat_steel_structural_dark",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}

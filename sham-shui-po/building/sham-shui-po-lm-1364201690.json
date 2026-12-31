@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810006-sham-shui-po-lm-1364201690",
+  "slug": "sham-shui-po-lm-1364201690",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/sham-shui-po",
+  "adcode": "810006",
+  "name": "深水埗区精品建筑 (1364201690)",
+  "nameEn": "Sham Shui Po Urban Landmark (1364201690)",
+  "category": "residential_highrise",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.152788,
+    "lat": 22.338401,
+    "baseAltM": 12.77,
+    "yawDeg": 140.17,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      1364201690
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "深水埗区精品建筑 (1364201690)",
+    "officialNameEn": "Sham Shui Po Urban Landmark (1364201690)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 85.1,
+    "architecturalHeightM": 89.6,
+    "floors": 23,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "现代高层阳台住宅塔楼（高 89.6m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
+      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/1364201690",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+      "https://www.skyscrapercenter.com/city/hong-kong"
+    ],
+    "photoReferences": [
+      {
+        "title": "深水埗区精品建筑 (1364201690) — Architectural & Footprint Verification (way/1364201690)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+        "sourceUrl": "https://www.openstreetmap.org/way/1364201690",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 深水埗区精品建筑 (1364201690) at (114.15279°E, 22.33840°N), height 89.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "深水埗区精品建筑 (1364201690) — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 深水埗区精品建筑 (1364201690).",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/sham-shui-po-lm-1364201690.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/sham-shui-po/landmarks/sham-shui-po-lm-1364201690.glb",
+    "sha256": "606be603b3372fcccbfa9ed182e90289ee4975e682d3f35c32bd5cc322048dc4",
+    "bytes": 37864,
+    "vertices": 522,
+    "triangles": 348,
+    "primitives": 11,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_facade_retail_podium",
+      "mat_facade_residential_balcony",
+      "mat_glass_curtain_sky",
+      "mat_metal_anodized_silver",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}

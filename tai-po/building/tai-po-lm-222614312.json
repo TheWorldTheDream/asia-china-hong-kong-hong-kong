@@ -1,0 +1,96 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810015-tai-po-lm-222614312",
+  "slug": "tai-po-lm-222614312",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/tai-po",
+  "adcode": "810015",
+  "name": "太和 Tai Wo",
+  "nameEn": "Tai Wo",
+  "category": "civic_hub",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.1611,
+    "lat": 22.451,
+    "baseAltM": 16.96,
+    "yawDeg": 227.83,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      222614312
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "太和 Tai Wo",
+    "officialNameEn": "Tai Wo",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 22.8,
+    "architecturalHeightM": 24.0,
+    "floors": 6,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "大跨度双曲波浪悬挑屋盖交通/文化枢纽（260.0m × 82.2m × 24.0m）",
+      "四周 0.52m 真三维内凹结构玻璃幕墙柱廊 + 连续法线双曲金属/PTFE 屋面与天际线光带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/222614312",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+      "https://www.skyscrapercenter.com/city/hong-kong"
+    ],
+    "photoReferences": [
+      {
+        "title": "太和 Tai Wo — Architectural & Footprint Verification (way/222614312)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+        "sourceUrl": "https://www.openstreetmap.org/way/222614312",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 太和 Tai Wo at (114.16110°E, 22.45100°N), height 24.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "太和 Tai Wo — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 太和 Tai Wo.",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/tai-po-lm-222614312.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/tai-po/landmarks/tai-po-lm-222614312.glb",
+    "sha256": "ee28e9be8761df2f2a3c0deccebb62d9dbf6b78db986e6bc080e3a846e6f2e93",
+    "bytes": 149908,
+    "vertices": 3346,
+    "triangles": 2420,
+    "primitives": 9,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (civic_hub OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}

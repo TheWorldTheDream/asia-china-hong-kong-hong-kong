@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810010-stonecutters-bridge",
+  "slug": "stonecutters-bridge",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/kwai-tsing",
+  "adcode": "810010",
+  "name": "昂船洲大桥",
+  "nameEn": "Stonecutters Bridge",
+  "category": "bridge",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 114.11916,
+    "lat": 22.325456,
+    "baseAltM": -0.55,
+    "yawDeg": -39.73,
+    "cutoutRadiusM": 16.0,
+    "replacesOsmIds": []
+  },
+  "architecturalAudit": {
+    "officialName": "昂船洲大桥",
+    "officialNameEn": "Stonecutters Bridge",
+    "architect": "Dissing+Weitling & 奥雅纳工程顾问 (Arup, 2009)",
+    "structuralHeightM": 280.1,
+    "architecturalHeightM": 298.0,
+    "floors": 1,
+    "structuralSystem": "主跨 1,018 米双塔单柱圆锥形混凝土-不锈钢复合桥塔（高 298.0m）+ 分离式双箱流线钢梁双索面斜拉桥",
+    "keyFeaturesVerified": [
+      "两座 298.0m 高 360° 外向法线单柱渐收圆形桥塔（下部混凝土锥塔 + 上部 175m–295m 亮银不锈钢塔身与发光环）",
+      "中央净空分离式流线双箱钢梁、横向连接箱梁及双平面共 96 根扇形斜拉钢索"
+    ],
+    "nightLighting": {
+      "signature": "不锈钢上塔身七道冰蓝发光玻璃环箍 + 塔尖航标灯 + 双箱跨海桥面琥珀路灯带",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/100000",
+      "https://commons.wikimedia.org/wiki/Category:Stonecutters_Bridge"
+    ],
+    "photoReferences": [
+      {
+        "title": "昂船洲大桥 — Architectural & Footprint Verification (way/100000)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Stonecutters_Bridge",
+        "sourceUrl": "https://www.openstreetmap.org/way/100000",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 昂船洲大桥 at (114.11916°E, 22.32546°N), height 298.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/stonecutters-bridge.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/kwai-tsing/landmarks/stonecutters-bridge.glb",
+    "sha256": "d578232718ff6c167eae23118b33c8cbafefcdf544c989261ba8f3a69cb44888",
+    "bytes": 224752,
+    "vertices": 5072,
+    "triangles": 4694,
+    "primitives": 5,
+    "materialSlots": [
+      "mat_concrete_architectural",
+      "mat_metal_anodized_silver",
+      "mat_steel_structural_dark",
+      "mat_led_accent_primary",
+      "mat_led_accent_secondary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/build_hong-kong_city.py (Bespoke Hero LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}

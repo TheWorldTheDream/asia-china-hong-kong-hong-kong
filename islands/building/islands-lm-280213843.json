@@ -1,0 +1,97 @@
+{
+  "schemaVersion": "theworld.building-provenance/v1",
+  "buildingId": "cn-810018-islands-lm-280213843",
+  "slug": "islands-lm-280213843",
+  "tier": "LoD3-Hero",
+  "regionId": "asia/china/hong-kong/hong-kong/islands",
+  "adcode": "810018",
+  "name": "离岛区精品建筑 (280213843)",
+  "nameEn": "Islands Urban Landmark (280213843)",
+  "category": "stadium_arena",
+  "location": {
+    "crs": "EPSG:4326",
+    "lon": 113.913387,
+    "lat": 22.296733,
+    "baseAltM": 2.39,
+    "yawDeg": 90.0,
+    "cutoutRadiusM": 0.0,
+    "replacesOsmIds": [
+      280213843
+    ]
+  },
+  "architecturalAudit": {
+    "officialName": "离岛区精品建筑 (280213843)",
+    "officialNameEn": "Islands Urban Landmark (280213843)",
+    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
+    "structuralHeightM": 49.6,
+    "architecturalHeightM": 52.2,
+    "floors": 13,
+    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "keyFeaturesVerified": [
+      "360° 外向法线环形空间钢肋网壳场馆造型（长轴 100.3m × 短轴 81.2m × 高 52.2m）",
+      "全周透光结构玻璃环廊 + 24 榀放射状银色金属肋架 + PTFE 膜结构屋盖与环形夜景灯带"
+    ],
+    "nightLighting": {
+      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "supportedModes": [
+        "daily",
+        "asian_games",
+        "golden_gala",
+        "cyber_pulse"
+      ]
+    },
+    "referenceSources": [
+      "https://www.openstreetmap.org/way/280213843",
+      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+      "https://www.skyscrapercenter.com/city/hong-kong"
+    ],
+    "photoReferences": [
+      {
+        "title": "离岛区精品建筑 (280213843) — Architectural & Footprint Verification (way/280213843)",
+        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
+        "sourceUrl": "https://www.openstreetmap.org/way/280213843",
+        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
+        "discoveryMode": "architecturalAndGeospatialAudit",
+        "observation": "Verified 离岛区精品建筑 (280213843) at (113.91339°E, 22.29673°N), height 52.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
+        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
+      },
+      {
+        "title": "离岛区精品建筑 (280213843) — Supplemental Architectural Reference #2",
+        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
+        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
+        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 离岛区精品建筑 (280213843).",
+        "usage": "Reference-only inspection; no external textures redistributed."
+      }
+    ]
+  },
+  "modelArtifact": {
+    "file": "landmarks/islands-lm-280213843.glb",
+    "regionPath": "asia/china/hong-kong/hong-kong/islands/landmarks/islands-lm-280213843.glb",
+    "sha256": "78e6790844fe267dbae9bbca917c88b7950ddf79c3fd7234fafdf89f05c28b69",
+    "bytes": 64164,
+    "vertices": 1146,
+    "triangles": 1016,
+    "primitives": 10,
+    "materialSlots": [
+      "mat_stone_granite_plaza",
+      "mat_stone_travertine_warm",
+      "mat_facade_office_stone",
+      "mat_concrete_architectural",
+      "mat_glass_clear_structural",
+      "mat_metal_anodized_silver",
+      "mat_shell_ptfe_perforated",
+      "mat_wood_timber_traditional",
+      "mat_foliage_canopy_lush",
+      "mat_led_accent_primary"
+    ],
+    "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
+  },
+  "provenance": {
+    "author": "TheWorld Hong Kong SAR Subagent",
+    "generator": "pipeline/city_builder_common.py (stadium_arena OSM-Calibrated LoD3)",
+    "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
+    "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
+    "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
+    "verifiedAt": "2026-12-31T17:23:37Z"
+  }
+}
