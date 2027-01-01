@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810011-nina-tower",
   "slug": "nina-tower",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/hong-kong/hong-kong/tsuen-wan",
   "adcode": "810011",
   "name": "如心广场双塔连桥",
@@ -48,7 +49,9 @@
       "https://commons.wikimedia.org/wiki/Category:Nina_Tower",
       "https://www.skyscrapercenter.com/building/nina-tower/339"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "如心广场双塔连桥 — Architectural & Footprint Verification (way/112284860)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Nina_Tower",

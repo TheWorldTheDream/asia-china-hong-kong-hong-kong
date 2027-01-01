@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810005-icc-kowloon",
   "slug": "icc-kowloon",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/hong-kong/hong-kong/yau-tsim-mong",
   "adcode": "810005",
   "name": "香港环球贸易广场",
@@ -46,7 +47,9 @@
       "https://commons.wikimedia.org/wiki/Category:International_Commerce_Centre",
       "https://www.skyscrapercenter.com/building/international-commerce-centre/137"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "香港环球贸易广场 — Architectural & Footprint Verification (way/25590249)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:International_Commerce_Centre",

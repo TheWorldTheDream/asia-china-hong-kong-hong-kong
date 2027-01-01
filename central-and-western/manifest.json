@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v6-a6a256ca30f8",
+  "buildId": "v6-50465e006494",
   "id": "asia/china/hong-kong/hong-kong/central-and-western",
   "adcode": "810001",
   "name": "中西区（中环金融核心 · 太平山顶 · 西环）",
@@ -81,14 +81,14 @@
     }
   },
   "stats": {
-    "buildingsCount": 4435,
+    "buildingsCount": 4430,
     "buildingsMidCount": 4124,
-    "landmarkCutouts": 311,
-    "landmarksCount": 310,
-    "landmarkBuildingsCount": 310,
+    "landmarkCutouts": 306,
+    "landmarksCount": 305,
+    "landmarkBuildingsCount": 305,
     "unmodeledOver100mCount": 0,
     "heightSources": {
-      "osm": 2542,
+      "osm": 2537,
       "dsm": 224,
       "typology": 1669
     },
@@ -107,21 +107,26 @@
       529.95
     ],
     "bytes": {
-      "terrainLow": 535136,
-      "terrainMid": 3645952,
-      "water": 1282740,
+      "terrainLow": 1443460,
+      "terrainMid": 3501640,
+      "water": 682140,
       "roads": 3446440,
-      "buildingsLow": 8512188,
-      "buildingsMid": 19195440
+      "buildingsLow": 8500532,
+      "buildingsMid": 19195096
     },
     "triangles": {
-      "terrainLow": 15470,
-      "terrainMid": 106594,
-      "water": 42714,
+      "terrainLow": 42088,
+      "terrainMid": 102378,
+      "water": 16269,
       "roads": 52532,
-      "buildingsLow": 92113,
+      "buildingsLow": 91985,
       "buildingsMid": 259397
-    }
+    },
+    "footprintDuplicatesResolved": 5,
+    "recentPhotoVerifiedLandmarksCount": 0,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "legacyPhotoAuditPendingCount": 3,
+    "proceduralLandmarksCount": 302
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
   "attribution": [
@@ -132,10 +137,24 @@
       "notes": "Administrative boundaries, coastlines, roads, waterways, and 4,439 building footprints."
     },
     {
-      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
-      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "name": "Mapzen Terrain Tiles on AWS Open Data (Terrarium z13)",
       "url": "https://registry.opendata.aws/terrain-tiles/",
-      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+      "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/{x}/{y}.png",
+      "license": "Public domain (USGS SRTM and GMTED2010, NOAA ETOPO1)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "zoom": 13,
+      "tilePixelSpacingApproxM": 17.68,
+      "gridSize": [
+        220,
+        220
+      ],
+      "gridSpacingApproxM": [
+        34.24,
+        26.55
+      ],
+      "verticalDatum": "Unverified for local tiles. No geoid or tide-datum transformation applied.",
+      "notes": "Global SRTM and GMTED2010 courtesy of USGS, ETOPO1 courtesy of NOAA. Source contributions vary by tile. Pixel spacing does not establish survey accuracy. Bilinear resampling at district cell centres and 3×3 outlier rejection. Input clipped to 0.35–2850 m, low water-mask cells below 4.5 m set to 0.45 m, then rounded to 0.01 m. Ground estimated by smoothing, local low-percentile filtering, mapped water and bank constraints. Rendered terrain is an adaptive mesh. No surveyed building, bathymetry or tide heights inferred.",
+      "landCoverMethod": "Classification derived from OpenStreetMap water, roads and buildings, elevation and local vegetation rules."
     },
     {
       "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
@@ -143,5 +162,29 @@
       "url": "https://github.com/TheWorldTheDream/asia-china-hong-kong-hong-kong",
       "notes": "100% >100m towers (304) and city-representative landmarks refined to LoD3."
     }
-  ]
+  ],
+  "waterModel": {
+    "source": "OpenStreetMap water polygons and open waterways (ODbL-1.0)",
+    "method": "Union of mapped banks preserving holes. Missing open canal or river widths estimated along mapped lines. Raster classes never extend the water boundary.",
+    "mappedAreaM2": 408409383.34,
+    "surfaceAreaM2": 408462576.58,
+    "elevationMethod": "Local DEM estimates with gradient-limited connecting reaches. Level lake and reservoir stages use interior samples or a local fallback. TIN shoreline controls and triangle intersection constraints maintain 0.08 m minimum terrain clearance at both LODs. Not bathymetry or live tide.",
+    "stageReferences": {
+      "seaDatumM": 0.0
+    },
+    "rangeM": [
+      0.0,
+      231.5435
+    ],
+    "navigation": {
+      "points": 122,
+      "method": "One continuous mapped river, ferry or configured route using a nominal 52 m inward bank buffer. Heights sampled on the rendered triangles. Empty if no qualifying route."
+    },
+    "shorelineSimplificationM": {
+      "detailed": 0.75,
+      "context": 6.0,
+      "additional": 0.0
+    },
+    "contextMinimumAreaM2": 150
+  }
 }

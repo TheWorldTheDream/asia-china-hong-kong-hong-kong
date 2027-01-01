@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810017-sai-kung-lm-775720146",
   "slug": "sai-kung-lm-775720146",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/sai-kung",
   "adcode": "810017",
-  "name": "西贡区精品建筑 (775720146)",
-  "nameEn": "Sai Kung Urban Landmark (775720146)",
-  "category": "commercial_landmark",
+  "name": "sai-kung 建筑 (775720146)",
+  "nameEn": "Building 775720146",
+  "category": "masonry_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 114.268422,
-    "lat": 22.292978,
+    "lon": 114.2684216,
+    "lat": 22.2929776,
     "baseAltM": 2.38,
     "yawDeg": 115.48,
     "cutoutRadiusM": 0.0,
@@ -20,19 +21,19 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "西贡区精品建筑 (775720146)",
-    "officialNameEn": "Sai Kung Urban Landmark (775720146)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 12.2,
+    "officialName": "sai-kung 建筑 (775720146)",
+    "officialNameEn": "Building 775720146",
+    "architect": "未核实",
     "architecturalHeightM": 12.8,
-    "floors": 3,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "OSM building:levels-derived estimate; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（143.1m × 118.2m）与高度（12.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/775720146 mapped exterior outline and any courtyard holes retained; height 12.80m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 3/4). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,59 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/775720146",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/way/775720146"
     ],
-    "photoReferences": [
-      {
-        "title": "西贡区精品建筑 (775720146) — Architectural & Footprint Verification (way/775720146)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/way/775720146",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 西贡区精品建筑 (775720146) at (114.26842°E, 22.29298°N), height 12.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "西贡区精品建筑 (775720146) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 西贡区精品建筑 (775720146).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/sai-kung-lm-775720146.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/sai-kung/landmarks/sai-kung-lm-775720146.glb",
-    "sha256": "8c5985911f5fa77a7f5e30f447726e07a398461d420be07a9436f7e14773686d",
-    "bytes": 79608,
-    "vertices": 1598,
-    "triangles": 886,
-    "primitives": 12,
+    "sha256": "10f6c86bbda32020fdaf3ce79432c7dcf8bacb76560a3732b043b1851757c81f",
+    "bytes": 36940,
+    "vertices": 848,
+    "triangles": 412,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_sky",
       "mat_glass_clear_structural",
-      "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:23:37Z"
+    "verifiedAt": "2027-01-01T01:54:12Z"
   }
 }

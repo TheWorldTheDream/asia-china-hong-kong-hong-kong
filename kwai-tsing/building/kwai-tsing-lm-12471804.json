@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810010-kwai-tsing-lm-12471804",
   "slug": "kwai-tsing-lm-12471804",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/kwai-tsing",
   "adcode": "810010",
-  "name": "葵青区精品建筑 (12471804)",
-  "nameEn": "Kwai Tsing Urban Landmark (12471804)",
-  "category": "commercial_landmark",
+  "name": "kwai-tsing 建筑 (12471804)",
+  "nameEn": "Building 12471804",
+  "category": "industrial_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 114.110349,
-    "lat": 22.335027,
+    "lon": 114.1103487,
+    "lat": 22.3350272,
     "baseAltM": 2.69,
     "yawDeg": 0.0,
     "cutoutRadiusM": 0.0,
@@ -20,19 +21,19 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "葵青区精品建筑 (12471804)",
-    "officialNameEn": "Kwai Tsing Urban Landmark (12471804)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 45.6,
+    "officialName": "kwai-tsing 建筑 (12471804)",
+    "officialNameEn": "Building 12471804",
+    "architect": "未核实",
     "architecturalHeightM": 48.0,
-    "floors": 12,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "OSM building:levels-derived estimate; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（143.0m × 135.7m）与高度（48.0m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM relation/12471804 mapped exterior outline and any courtyard holes retained; height 48.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 1/15). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,59 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/relation/12471804",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/relation/12471804"
     ],
-    "photoReferences": [
-      {
-        "title": "葵青区精品建筑 (12471804) — Architectural & Footprint Verification (relation/12471804)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/relation/12471804",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 葵青区精品建筑 (12471804) at (114.11035°E, 22.33503°N), height 48.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "葵青区精品建筑 (12471804) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 葵青区精品建筑 (12471804).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/kwai-tsing-lm-12471804.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/kwai-tsing/landmarks/kwai-tsing-lm-12471804.glb",
-    "sha256": "49601f980d21bd6f29e53b2e34a381baa9236f1664b746f91238a504890b1c65",
-    "bytes": 100304,
-    "vertices": 2158,
-    "triangles": 1166,
-    "primitives": 12,
+    "sha256": "f9050c3d02695567a706ecda9e158c44ffd3fa5014d8ed2d4480f1f2d8dd3d94",
+    "bytes": 59936,
+    "vertices": 1458,
+    "triangles": 702,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_charcoal",
       "mat_glass_clear_structural",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; industrial_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:23:37Z"
+    "verifiedAt": "2027-01-01T01:54:07Z"
   }
 }

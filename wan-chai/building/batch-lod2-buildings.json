@@ -4,8 +4,8 @@
   "tier": "LoD1+LoD2-Batch",
   "regionId": "asia/china/hong-kong/hong-kong/wan-chai",
   "adcode": "810002",
-  "name": "湾仔区（会展中心 · 铜锣湾 · 跑马地） 3,256 栋开源矢量三维化建筑群",
-  "nameEn": "Wan Chai District (HKCEC · Causeway Bay · Happy Valley) 3,256 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "name": "湾仔区（会展中心 · 铜锣湾 · 跑马地） 3,252 栋开源矢量三维化建筑群",
+  "nameEn": "Wan Chai District (HKCEC · Causeway Bay · Happy Valley) 3,252 Open-Data 3D Buildings (LoD1 & LoD2)",
   "bounds": [
     114.15535,
     22.247,
@@ -13,11 +13,11 @@
     22.296
   ],
   "buildingCounts": {
-    "lod1Total": 3256,
+    "lod1Total": 3252,
     "lod2WithLandmarkCutouts": 3066,
-    "landmarkCutoutsExcluded": 190,
+    "landmarkCutoutsExcluded": 186,
     "heightInferenceBreakdown": {
-      "osm": 1704,
+      "osm": 1700,
       "dsm": 79,
       "typology": 1473
     },
@@ -31,10 +31,24 @@
       "notes": "Administrative boundaries, coastlines, roads, waterways, and 3,259 building footprints."
     },
     {
-      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
-      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "name": "Mapzen Terrain Tiles on AWS Open Data (Terrarium z13)",
       "url": "https://registry.opendata.aws/terrain-tiles/",
-      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+      "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/{x}/{y}.png",
+      "license": "Public domain (USGS SRTM and GMTED2010, NOAA ETOPO1)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "zoom": 13,
+      "tilePixelSpacingApproxM": 17.68,
+      "gridSize": [
+        220,
+        220
+      ],
+      "gridSpacingApproxM": [
+        26.15,
+        24.66
+      ],
+      "verticalDatum": "Unverified for local tiles. No geoid or tide-datum transformation applied.",
+      "notes": "Global SRTM and GMTED2010 courtesy of USGS, ETOPO1 courtesy of NOAA. Source contributions vary by tile. Pixel spacing does not establish survey accuracy. Bilinear resampling at district cell centres and 3×3 outlier rejection. Input clipped to 0.35–2850 m, low water-mask cells below 4.5 m set to 0.45 m, then rounded to 0.01 m. Ground estimated by smoothing, local low-percentile filtering, mapped water and bank constraints. Rendered terrain is an adaptive mesh. No surveyed building, bathymetry or tide heights inferred.",
+      "landCoverMethod": "Classification derived from OpenStreetMap water, roads and buildings, elevation and local vegetation rules."
     },
     {
       "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
@@ -46,10 +60,10 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "38274083567b7a311dca0e103a1aee9cdb59d03a4eef202006f76ae0d8cd5a22",
-      "bytes": 6475332,
-      "vertices": 127970,
-      "triangles": 70270,
+      "sha256": "5e9b78726fc30ac218b5d66ba284f9486706ab9e08cb013b99db049704dd9445",
+      "bytes": 6469284,
+      "vertices": 127850,
+      "triangles": 70206,
       "primitives": 1,
       "materialSlots": [
         "buildings_lod1_massing"
@@ -58,8 +72,8 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "fa88b9830083405f3ed04fe4506622e5f31ffa5f9a6e960ae838816b56cf18cd",
-      "bytes": 16589192,
+      "sha256": "bd9fe0dca84918d65043b632af20c9282376c51180e9ae99c6d13387605e10f6",
+      "bytes": 16588872,
       "vertices": 433106,
       "triangles": 225312,
       "primitives": 15,
@@ -83,5 +97,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2026-12-31T17:23:37Z"
+  "verifiedAt": "2027-01-01T02:09:19Z"
 }

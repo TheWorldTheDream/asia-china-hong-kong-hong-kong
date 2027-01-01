@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810001-two-ifc",
   "slug": "two-ifc",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/hong-kong/hong-kong/central-and-western",
   "adcode": "810001",
   "name": "国际金融中心二期",
@@ -46,7 +47,9 @@
       "https://commons.wikimedia.org/wiki/Category:Two_International_Finance_Centre",
       "https://www.skyscrapercenter.com/building/two-international-finance-centre/205"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "国际金融中心二期 — Architectural & Footprint Verification (way/25589595)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Two_International_Finance_Centre",

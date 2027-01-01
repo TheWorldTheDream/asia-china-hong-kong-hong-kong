@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810001-bank-of-china-tower",
   "slug": "bank-of-china-tower",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/central-and-western",
   "adcode": "810001",
   "name": "香港中银大厦",
@@ -46,7 +47,9 @@
       "https://commons.wikimedia.org/wiki/Category:Bank_of_China_Tower_(Hong_Kong)",
       "https://www.skyscrapercenter.com/building/bank-of-china-tower/261"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "香港中银大厦 — Architectural & Footprint Verification (way/25604760)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Bank_of_China_Tower_(Hong_Kong)",

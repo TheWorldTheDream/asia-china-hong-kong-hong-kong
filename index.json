@@ -4,12 +4,16 @@
   "name": "香港特别行政区",
   "nameEn": "Hong Kong SAR",
   "repo": "TheWorldTheDream/asia-china-hong-kong-hong-kong",
-  "updatedAt": "2026-12-31T17:23:37Z",
+  "updatedAt": "2027-01-01T02:09:25.749Z",
   "summary": {
     "districtsCount": 18,
-    "buildingsCount": 70646,
-    "landmarksCount": 4955,
-    "unmodeledOver100mCount": 0
+    "buildingsCount": 70629,
+    "landmarksCount": 4939,
+    "unmodeledOver100mCount": 0,
+    "recentPhotoVerifiedLandmarksCount": 0,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "legacyPhotoAuditPendingCount": 10,
+    "proceduralLandmarksCount": 4929
   },
   "districts": [
     {
@@ -27,36 +31,17 @@
       "origin": {
         "lon": 114.1588,
         "lat": 22.2819,
-        "altM": 0.0
+        "altM": 0
       },
-      "buildingsCount": 4435,
-      "landmarksCount": 310,
-      "landmarkBuildingsCount": 310,
-      "landmarkRatioPct": 6.99,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/wan-chai",
-      "district": "wan-chai",
-      "adcode": "810002",
-      "name": "湾仔区（会展中心 · 铜锣湾 · 跑马地）",
-      "nameEn": "Wan Chai District (HKCEC · Causeway Bay · Happy Valley)",
-      "bounds": [
-        114.15535,
-        22.247,
-        114.21116,
-        22.296
-      ],
-      "origin": {
-        "lon": 114.1735,
-        "lat": 22.2808,
-        "altM": 0.0
-      },
-      "buildingsCount": 3256,
-      "landmarksCount": 188,
-      "landmarkBuildingsCount": 188,
-      "landmarkRatioPct": 5.77,
-      "unmodeledOver100mCount": 0
+      "buildingsCount": 4430,
+      "landmarksCount": 305,
+      "landmarkBuildingsCount": 305,
+      "landmarkRatioPct": 6.88,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 3,
+      "proceduralLandmarksCount": 302
     },
     {
       "id": "asia/china/hong-kong/hong-kong/eastern",
@@ -73,335 +58,17 @@
       "origin": {
         "lon": 114.2125,
         "lat": 22.2865,
-        "altM": 0.0
+        "altM": 0
       },
       "buildingsCount": 2513,
       "landmarksCount": 206,
       "landmarkBuildingsCount": 206,
       "landmarkRatioPct": 8.2,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/southern",
-      "district": "southern",
-      "adcode": "810004",
-      "name": "南区（浅水湾 · 香港仔 · 赤柱 · 数码港）",
-      "nameEn": "Southern District (Repulse Bay · Aberdeen · Stanley · Cyberport)",
-      "bounds": [
-        114.11082,
-        22.187,
-        114.27,
-        22.28268
-      ],
-      "origin": {
-        "lon": 114.155,
-        "lat": 22.2475,
-        "altM": 0.0
-      },
-      "buildingsCount": 4590,
-      "landmarksCount": 270,
-      "landmarkBuildingsCount": 270,
-      "landmarkRatioPct": 5.88,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/yau-tsim-mong",
-      "district": "yau-tsim-mong",
-      "adcode": "810005",
-      "name": "油尖旺区（尖沙咀 · 西九文化区 · 环球贸易广场 · 旺角）",
-      "nameEn": "Yau Tsim Mong District (Tsim Sha Tsui · West Kowloon · ICC · Mong Kok)",
-      "bounds": [
-        114.142,
-        22.284,
-        114.19443,
-        22.338
-      ],
-      "origin": {
-        "lon": 114.1605,
-        "lat": 22.3032,
-        "altM": 0.0
-      },
-      "buildingsCount": 4735,
-      "landmarksCount": 290,
-      "landmarkBuildingsCount": 290,
-      "landmarkRatioPct": 6.12,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/sham-shui-po",
-      "district": "sham-shui-po",
-      "adcode": "810006",
-      "name": "深水埗区（长沙湾 · 荔枝角 · 昂船洲）",
-      "nameEn": "Sham Shui Po District (Cheung Sha Wan · Lai Chi Kok · Stonecutters Island)",
-      "bounds": [
-        114.12,
-        22.304,
-        114.18456,
-        22.356
-      ],
-      "origin": {
-        "lon": 114.1585,
-        "lat": 22.3308,
-        "altM": 0.0
-      },
-      "buildingsCount": 4003,
-      "landmarksCount": 244,
-      "landmarkBuildingsCount": 244,
-      "landmarkRatioPct": 6.1,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/kowloon-city",
-      "district": "kowloon-city",
-      "adcode": "810007",
-      "name": "九龙城区（启德体育园 · 红磡 · 九龙塘）",
-      "nameEn": "Kowloon City District (Kai Tak Sports Park · Hung Hom · Kowloon Tong)",
-      "bounds": [
-        114.16517,
-        22.29,
-        114.226,
-        22.35405
-      ],
-      "origin": {
-        "lon": 114.1915,
-        "lat": 22.3185,
-        "altM": 0.0
-      },
-      "buildingsCount": 3742,
-      "landmarksCount": 221,
-      "landmarkBuildingsCount": 221,
-      "landmarkRatioPct": 5.91,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/wong-tai-sin",
-      "district": "wong-tai-sin",
-      "adcode": "810008",
-      "name": "黄大仙区（狮子山麓 · 啬色园黄大仙祠 · 钻石山）",
-      "nameEn": "Wong Tai Sin District (Lion Rock · Sik Sik Yuen Temple · Diamond Hill)",
-      "bounds": [
-        114.17363,
-        22.32,
-        114.23097,
-        22.37
-      ],
-      "origin": {
-        "lon": 114.1935,
-        "lat": 22.342,
-        "altM": 0.0
-      },
-      "buildingsCount": 1339,
-      "landmarksCount": 186,
-      "landmarkBuildingsCount": 186,
-      "landmarkRatioPct": 13.89,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/kwun-tong",
-      "district": "kwun-tong",
-      "adcode": "810009",
-      "name": "观塘区（九龙东CBD2 · 观塘商贸区 · 油塘）",
-      "nameEn": "Kwun Tong District (Kowloon East CBD2 · Kwun Tong Business Area · Yau Tong)",
-      "bounds": [
-        114.19554,
-        22.27788,
-        114.256,
-        22.344
-      ],
-      "origin": {
-        "lon": 114.2255,
-        "lat": 22.312,
-        "altM": 0.0
-      },
-      "buildingsCount": 2390,
-      "landmarksCount": 361,
-      "landmarkBuildingsCount": 361,
-      "landmarkRatioPct": 15.1,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/kwai-tsing",
-      "district": "kwai-tsing",
-      "adcode": "810010",
-      "name": "葵青区（葵涌货柜码头 · 青衣 · 昂船洲大桥）",
-      "nameEn": "Kwai Tsing District (Kwai Chung Container Terminals · Tsing Yi · Stonecutters Bridge)",
-      "bounds": [
-        114.07296,
-        22.31,
-        114.158,
-        22.39139
-      ],
-      "origin": {
-        "lon": 114.116,
-        "lat": 22.355,
-        "altM": 0.0
-      },
-      "buildingsCount": 2706,
-      "landmarksCount": 232,
-      "landmarkBuildingsCount": 231,
-      "landmarkRatioPct": 8.54,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/tsuen-wan",
-      "district": "tsuen-wan",
-      "adcode": "810011",
-      "name": "荃湾区（如心广场 · 荃湾西海滨 · 马湾青马大桥）",
-      "nameEn": "Tsuen Wan District (Nina Tower · Tsuen Wan West Waterfront · Ma Wan Tsing Ma Bridge)",
-      "bounds": [
-        113.98899,
-        22.30497,
-        114.16724,
-        22.423
-      ],
-      "origin": {
-        "lon": 114.1138,
-        "lat": 22.3688,
-        "altM": 0.0
-      },
-      "buildingsCount": 4448,
-      "landmarksCount": 263,
-      "landmarkBuildingsCount": 262,
-      "landmarkRatioPct": 5.89,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/tuen-mun",
-      "district": "tuen-mun",
-      "adcode": "810012",
-      "name": "屯门区（黄金海岸 · 屯门市中心 · 青山湾）",
-      "nameEn": "Tuen Mun District (Gold Coast · Tuen Mun Town Centre · Castle Peak Bay)",
-      "bounds": [
-        113.87575,
-        22.31645,
-        114.06839,
-        22.45
-      ],
-      "origin": {
-        "lon": 113.9765,
-        "lat": 22.3915,
-        "altM": 0.0
-      },
-      "buildingsCount": 4689,
-      "landmarksCount": 291,
-      "landmarkBuildingsCount": 291,
-      "landmarkRatioPct": 6.21,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/yuen-long",
-      "district": "yuen-long",
-      "adcode": "810013",
-      "name": "元朗区（元朗市中心 · 天水围 · 深圳湾口岸南岸）",
-      "nameEn": "Yuen Long District (Yuen Long Town · Tin Shui Wai · Shenzhen Bay Port South)",
-      "bounds": [
-        113.93484,
-        22.38888,
-        114.12101,
-        22.528
-      ],
-      "origin": {
-        "lon": 114.028,
-        "lat": 22.4445,
-        "altM": 0.0
-      },
-      "buildingsCount": 4797,
-      "landmarksCount": 284,
-      "landmarkBuildingsCount": 284,
-      "landmarkRatioPct": 5.92,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/north",
-      "district": "north",
-      "adcode": "810014",
-      "name": "北区（上水 · 粉岭 · 罗湖香园围口岸）",
-      "nameEn": "North District (Sheung Shui · Fanling · Lo Wu & Heung Yuen Wai Ports)",
-      "bounds": [
-        114.06934,
-        22.46534,
-        114.323,
-        22.565
-      ],
-      "origin": {
-        "lon": 114.1385,
-        "lat": 22.498,
-        "altM": 0.0
-      },
-      "buildingsCount": 4796,
-      "landmarksCount": 286,
-      "landmarkBuildingsCount": 286,
-      "landmarkRatioPct": 5.96,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/tai-po",
-      "district": "tai-po",
-      "adcode": "810015",
-      "name": "大埔区（吐露港 · 白石角科学园北 · 大埔墟）",
-      "nameEn": "Tai Po District (Tolo Harbour · Pak Shek Kok · Tai Po Market)",
-      "bounds": [
-        114.10972,
-        22.39186,
-        114.44336,
-        22.55302
-      ],
-      "origin": {
-        "lon": 114.1695,
-        "lat": 22.4508,
-        "altM": 0.0
-      },
-      "buildingsCount": 4796,
-      "landmarksCount": 274,
-      "landmarkBuildingsCount": 274,
-      "landmarkRatioPct": 5.71,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/sha-tin",
-      "district": "sha-tin",
-      "adcode": "810016",
-      "name": "沙田区（城门河两岸 · 香港科学园 · 马鞍山）",
-      "nameEn": "Sha Tin District (Shing Mun River · Hong Kong Science Park · Ma On Shan)",
-      "bounds": [
-        114.13404,
-        22.33805,
-        114.273,
-        22.446
-      ],
-      "origin": {
-        "lon": 114.195,
-        "lat": 22.3855,
-        "altM": 0.0
-      },
-      "buildingsCount": 3818,
-      "landmarksCount": 398,
-      "landmarkBuildingsCount": 398,
-      "landmarkRatioPct": 10.42,
-      "unmodeledOver100mCount": 0
-    },
-    {
-      "id": "asia/china/hong-kong/hong-kong/sai-kung",
-      "district": "sai-kung",
-      "adcode": "810017",
-      "name": "西贡区（将军澳新城 · 清水湾 · 西贡海岛）",
-      "nameEn": "Sai Kung District (Tseung Kwan O New Town · Clear Water Bay · Sai Kung Islands)",
-      "bounds": [
-        114.21885,
-        22.23042,
-        114.445,
-        22.453
-      ],
-      "origin": {
-        "lon": 114.2605,
-        "lat": 22.3085,
-        "altM": 0.0
-      },
-      "buildingsCount": 4797,
-      "landmarksCount": 365,
-      "landmarkBuildingsCount": 365,
-      "landmarkRatioPct": 7.61,
-      "unmodeledOver100mCount": 0
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 1,
+      "proceduralLandmarksCount": 205
     },
     {
       "id": "asia/china/hong-kong/hong-kong/islands",
@@ -418,13 +85,422 @@
       "origin": {
         "lon": 113.935,
         "lat": 22.308,
-        "altM": 0.0
+        "altM": 0
       },
       "buildingsCount": 4796,
       "landmarksCount": 286,
       "landmarkBuildingsCount": 286,
       "landmarkRatioPct": 5.96,
-      "unmodeledOver100mCount": 0
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 1,
+      "proceduralLandmarksCount": 285
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/kowloon-city",
+      "district": "kowloon-city",
+      "adcode": "810007",
+      "name": "九龙城区（启德体育园 · 红磡 · 九龙塘）",
+      "nameEn": "Kowloon City District (Kai Tak Sports Park · Hung Hom · Kowloon Tong)",
+      "bounds": [
+        114.16517,
+        22.29,
+        114.226,
+        22.35405
+      ],
+      "origin": {
+        "lon": 114.1915,
+        "lat": 22.3185,
+        "altM": 0
+      },
+      "buildingsCount": 3739,
+      "landmarksCount": 218,
+      "landmarkBuildingsCount": 218,
+      "landmarkRatioPct": 5.83,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 218
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/kwai-tsing",
+      "district": "kwai-tsing",
+      "adcode": "810010",
+      "name": "葵青区（葵涌货柜码头 · 青衣 · 昂船洲大桥）",
+      "nameEn": "Kwai Tsing District (Kwai Chung Container Terminals · Tsing Yi · Stonecutters Bridge)",
+      "bounds": [
+        114.07296,
+        22.31,
+        114.158,
+        22.39139
+      ],
+      "origin": {
+        "lon": 114.116,
+        "lat": 22.355,
+        "altM": 0
+      },
+      "buildingsCount": 2706,
+      "landmarksCount": 232,
+      "landmarkBuildingsCount": 231,
+      "landmarkRatioPct": 8.54,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 232
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/kwun-tong",
+      "district": "kwun-tong",
+      "adcode": "810009",
+      "name": "观塘区（九龙东CBD2 · 观塘商贸区 · 油塘）",
+      "nameEn": "Kwun Tong District (Kowloon East CBD2 · Kwun Tong Business Area · Yau Tong)",
+      "bounds": [
+        114.19554,
+        22.27788,
+        114.256,
+        22.344
+      ],
+      "origin": {
+        "lon": 114.2255,
+        "lat": 22.312,
+        "altM": 0
+      },
+      "buildingsCount": 2390,
+      "landmarksCount": 361,
+      "landmarkBuildingsCount": 361,
+      "landmarkRatioPct": 15.1,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 361
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/north",
+      "district": "north",
+      "adcode": "810014",
+      "name": "北区（上水 · 粉岭 · 罗湖香园围口岸）",
+      "nameEn": "North District (Sheung Shui · Fanling · Lo Wu & Heung Yuen Wai Ports)",
+      "bounds": [
+        114.06934,
+        22.46534,
+        114.323,
+        22.565
+      ],
+      "origin": {
+        "lon": 114.1385,
+        "lat": 22.498,
+        "altM": 0
+      },
+      "buildingsCount": 4795,
+      "landmarksCount": 285,
+      "landmarkBuildingsCount": 285,
+      "landmarkRatioPct": 5.94,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 285
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/sai-kung",
+      "district": "sai-kung",
+      "adcode": "810017",
+      "name": "西贡区（将军澳新城 · 清水湾 · 西贡海岛）",
+      "nameEn": "Sai Kung District (Tseung Kwan O New Town · Clear Water Bay · Sai Kung Islands)",
+      "bounds": [
+        114.21885,
+        22.23042,
+        114.445,
+        22.453
+      ],
+      "origin": {
+        "lon": 114.2605,
+        "lat": 22.3085,
+        "altM": 0
+      },
+      "buildingsCount": 4797,
+      "landmarksCount": 365,
+      "landmarkBuildingsCount": 365,
+      "landmarkRatioPct": 7.61,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 365
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/sha-tin",
+      "district": "sha-tin",
+      "adcode": "810016",
+      "name": "沙田区（城门河两岸 · 香港科学园 · 马鞍山）",
+      "nameEn": "Sha Tin District (Shing Mun River · Hong Kong Science Park · Ma On Shan)",
+      "bounds": [
+        114.13404,
+        22.33805,
+        114.273,
+        22.446
+      ],
+      "origin": {
+        "lon": 114.195,
+        "lat": 22.3855,
+        "altM": 0
+      },
+      "buildingsCount": 3818,
+      "landmarksCount": 398,
+      "landmarkBuildingsCount": 398,
+      "landmarkRatioPct": 10.42,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 398
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/sham-shui-po",
+      "district": "sham-shui-po",
+      "adcode": "810006",
+      "name": "深水埗区（长沙湾 · 荔枝角 · 昂船洲）",
+      "nameEn": "Sham Shui Po District (Cheung Sha Wan · Lai Chi Kok · Stonecutters Island)",
+      "bounds": [
+        114.12,
+        22.304,
+        114.18456,
+        22.356
+      ],
+      "origin": {
+        "lon": 114.1585,
+        "lat": 22.3308,
+        "altM": 0
+      },
+      "buildingsCount": 4003,
+      "landmarksCount": 244,
+      "landmarkBuildingsCount": 244,
+      "landmarkRatioPct": 6.1,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 244
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/southern",
+      "district": "southern",
+      "adcode": "810004",
+      "name": "南区（浅水湾 · 香港仔 · 赤柱 · 数码港）",
+      "nameEn": "Southern District (Repulse Bay · Aberdeen · Stanley · Cyberport)",
+      "bounds": [
+        114.11082,
+        22.187,
+        114.27,
+        22.28268
+      ],
+      "origin": {
+        "lon": 114.155,
+        "lat": 22.2475,
+        "altM": 0
+      },
+      "buildingsCount": 4590,
+      "landmarksCount": 270,
+      "landmarkBuildingsCount": 270,
+      "landmarkRatioPct": 5.88,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 270
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/tai-po",
+      "district": "tai-po",
+      "adcode": "810015",
+      "name": "大埔区（吐露港 · 白石角科学园北 · 大埔墟）",
+      "nameEn": "Tai Po District (Tolo Harbour · Pak Shek Kok · Tai Po Market)",
+      "bounds": [
+        114.10972,
+        22.39186,
+        114.44336,
+        22.55302
+      ],
+      "origin": {
+        "lon": 114.1695,
+        "lat": 22.4508,
+        "altM": 0
+      },
+      "buildingsCount": 4796,
+      "landmarksCount": 274,
+      "landmarkBuildingsCount": 274,
+      "landmarkRatioPct": 5.71,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 274
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/tsuen-wan",
+      "district": "tsuen-wan",
+      "adcode": "810011",
+      "name": "荃湾区（如心广场 · 荃湾西海滨 · 马湾青马大桥）",
+      "nameEn": "Tsuen Wan District (Nina Tower · Tsuen Wan West Waterfront · Ma Wan Tsing Ma Bridge)",
+      "bounds": [
+        113.98899,
+        22.30497,
+        114.16724,
+        22.423
+      ],
+      "origin": {
+        "lon": 114.1138,
+        "lat": 22.3688,
+        "altM": 0
+      },
+      "buildingsCount": 4448,
+      "landmarksCount": 263,
+      "landmarkBuildingsCount": 262,
+      "landmarkRatioPct": 5.89,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 2,
+      "proceduralLandmarksCount": 261
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/tuen-mun",
+      "district": "tuen-mun",
+      "adcode": "810012",
+      "name": "屯门区（黄金海岸 · 屯门市中心 · 青山湾）",
+      "nameEn": "Tuen Mun District (Gold Coast · Tuen Mun Town Centre · Castle Peak Bay)",
+      "bounds": [
+        113.87575,
+        22.31645,
+        114.06839,
+        22.45
+      ],
+      "origin": {
+        "lon": 113.9765,
+        "lat": 22.3915,
+        "altM": 0
+      },
+      "buildingsCount": 4689,
+      "landmarksCount": 291,
+      "landmarkBuildingsCount": 291,
+      "landmarkRatioPct": 6.21,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 291
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/wan-chai",
+      "district": "wan-chai",
+      "adcode": "810002",
+      "name": "湾仔区（会展中心 · 铜锣湾 · 跑马地）",
+      "nameEn": "Wan Chai District (HKCEC · Causeway Bay · Happy Valley)",
+      "bounds": [
+        114.15535,
+        22.247,
+        114.21116,
+        22.296
+      ],
+      "origin": {
+        "lon": 114.1735,
+        "lat": 22.2808,
+        "altM": 0
+      },
+      "buildingsCount": 3252,
+      "landmarksCount": 185,
+      "landmarkBuildingsCount": 185,
+      "landmarkRatioPct": 5.69,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 2,
+      "proceduralLandmarksCount": 183
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/wong-tai-sin",
+      "district": "wong-tai-sin",
+      "adcode": "810008",
+      "name": "黄大仙区（狮子山麓 · 啬色园黄大仙祠 · 钻石山）",
+      "nameEn": "Wong Tai Sin District (Lion Rock · Sik Sik Yuen Temple · Diamond Hill)",
+      "bounds": [
+        114.17363,
+        22.32,
+        114.23097,
+        22.37
+      ],
+      "origin": {
+        "lon": 114.1935,
+        "lat": 22.342,
+        "altM": 0
+      },
+      "buildingsCount": 1339,
+      "landmarksCount": 186,
+      "landmarkBuildingsCount": 186,
+      "landmarkRatioPct": 13.89,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 186
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/yau-tsim-mong",
+      "district": "yau-tsim-mong",
+      "adcode": "810005",
+      "name": "油尖旺区（尖沙咀 · 西九文化区 · 环球贸易广场 · 旺角）",
+      "nameEn": "Yau Tsim Mong District (Tsim Sha Tsui · West Kowloon · ICC · Mong Kok)",
+      "bounds": [
+        114.142,
+        22.284,
+        114.19443,
+        22.338
+      ],
+      "origin": {
+        "lon": 114.1605,
+        "lat": 22.3032,
+        "altM": 0
+      },
+      "buildingsCount": 4731,
+      "landmarksCount": 286,
+      "landmarkBuildingsCount": 286,
+      "landmarkRatioPct": 6.05,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 1,
+      "proceduralLandmarksCount": 285
+    },
+    {
+      "id": "asia/china/hong-kong/hong-kong/yuen-long",
+      "district": "yuen-long",
+      "adcode": "810013",
+      "name": "元朗区（元朗市中心 · 天水围 · 深圳湾口岸南岸）",
+      "nameEn": "Yuen Long District (Yuen Long Town · Tin Shui Wai · Shenzhen Bay Port South)",
+      "bounds": [
+        113.93484,
+        22.38888,
+        114.12101,
+        22.528
+      ],
+      "origin": {
+        "lon": 114.028,
+        "lat": 22.4445,
+        "altM": 0
+      },
+      "buildingsCount": 4797,
+      "landmarksCount": 284,
+      "landmarkBuildingsCount": 284,
+      "landmarkRatioPct": 5.92,
+      "unmodeledOver100mCount": 0,
+      "recentPhotoVerifiedLandmarksCount": 0,
+      "recentPhotoVerifiedBuildingCount": 0,
+      "legacyPhotoAuditPendingCount": 0,
+      "proceduralLandmarksCount": 284
     }
   ]
 }

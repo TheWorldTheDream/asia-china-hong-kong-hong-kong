@@ -4,8 +4,8 @@
   "tier": "LoD1+LoD2-Batch",
   "regionId": "asia/china/hong-kong/hong-kong/yau-tsim-mong",
   "adcode": "810005",
-  "name": "油尖旺区（尖沙咀 · 西九文化区 · 环球贸易广场 · 旺角） 4,735 栋开源矢量三维化建筑群",
-  "nameEn": "Yau Tsim Mong District (Tsim Sha Tsui · West Kowloon · ICC · Mong Kok) 4,735 Open-Data 3D Buildings (LoD1 & LoD2)",
+  "name": "油尖旺区（尖沙咀 · 西九文化区 · 环球贸易广场 · 旺角） 4,731 栋开源矢量三维化建筑群",
+  "nameEn": "Yau Tsim Mong District (Tsim Sha Tsui · West Kowloon · ICC · Mong Kok) 4,731 Open-Data 3D Buildings (LoD1 & LoD2)",
   "bounds": [
     114.142,
     22.284,
@@ -13,11 +13,11 @@
     22.338
   ],
   "buildingCounts": {
-    "lod1Total": 4735,
+    "lod1Total": 4731,
     "lod2WithLandmarkCutouts": 4443,
-    "landmarkCutoutsExcluded": 292,
+    "landmarkCutoutsExcluded": 288,
     "heightInferenceBreakdown": {
-      "osm": 3179,
+      "osm": 3175,
       "dsm": 266,
       "typology": 1290
     },
@@ -31,10 +31,24 @@
       "notes": "Administrative boundaries, coastlines, roads, waterways, and 4,756 building footprints."
     },
     {
-      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
-      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "name": "Mapzen Terrain Tiles on AWS Open Data (Terrarium z13)",
       "url": "https://registry.opendata.aws/terrain-tiles/",
-      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+      "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/{x}/{y}.png",
+      "license": "Public domain (USGS SRTM and GMTED2010, NOAA ETOPO1)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "zoom": 13,
+      "tilePixelSpacingApproxM": 17.68,
+      "gridSize": [
+        220,
+        220
+      ],
+      "gridSpacingApproxM": [
+        24.56,
+        27.18
+      ],
+      "verticalDatum": "Unverified for local tiles. No geoid or tide-datum transformation applied.",
+      "notes": "Global SRTM and GMTED2010 courtesy of USGS, ETOPO1 courtesy of NOAA. Source contributions vary by tile. Pixel spacing does not establish survey accuracy. Bilinear resampling at district cell centres and 3×3 outlier rejection. Input clipped to 0.35–2850 m, low water-mask cells below 4.5 m set to 0.45 m, then rounded to 0.01 m. Ground estimated by smoothing, local low-percentile filtering, mapped water and bank constraints. Rendered terrain is an adaptive mesh. No surveyed building, bathymetry or tide heights inferred.",
+      "landCoverMethod": "Classification derived from OpenStreetMap water, roads and buildings, elevation and local vegetation rules."
     },
     {
       "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
@@ -46,10 +60,10 @@
   "artifacts": {
     "lod1": {
       "file": "buildings/low.glb",
-      "sha256": "86b2f74ccb9e1adf4c93175e5bd94201a2f79022dfe9d8a6f5d58bf7fa626a64",
-      "bytes": 9032860,
-      "vertices": 178615,
-      "triangles": 97699,
+      "sha256": "d9378b8d9d0ad4e012072f2dae1596219988e44293418bd72dd2047ebc70e8c0",
+      "bytes": 9018364,
+      "vertices": 178330,
+      "triangles": 97536,
       "primitives": 1,
       "materialSlots": [
         "buildings_lod1_massing"
@@ -58,8 +72,8 @@
     },
     "lod2": {
       "file": "buildings/mid.glb",
-      "sha256": "40d997046bf6810c44f6c0705d1d7efe2b70bbaab53c1bab8772c7ef6ea4e064",
-      "bytes": 20531944,
+      "sha256": "c551da755b43e91e19b4afdb2471478704696164d69c6acb282f909dbec5727d",
+      "bytes": 20531604,
       "vertices": 536671,
       "triangles": 277555,
       "primitives": 16,
@@ -84,5 +98,5 @@
       "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
     }
   },
-  "verifiedAt": "2026-12-31T17:23:37Z"
+  "verifiedAt": "2027-01-01T02:09:19Z"
 }

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810003-one-island-east",
   "slug": "one-island-east",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/hong-kong/hong-kong/eastern",
   "adcode": "810003",
   "name": "港岛东中心",
@@ -45,7 +46,9 @@
       "https://commons.wikimedia.org/wiki/Category:One_Island_East",
       "https://www.skyscrapercenter.com/building/one-island-east/411"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "港岛东中心 — Architectural & Footprint Verification (way/100457821)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:One_Island_East",

@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810008-wong-tai-sin-temple",
   "slug": "wong-tai-sin-temple",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/wong-tai-sin",
   "adcode": "810008",
   "name": "啬色园黄大仙祠古建筑群",
@@ -59,7 +60,9 @@
       "https://www.openstreetmap.org/way/264462813",
       "https://commons.wikimedia.org/wiki/Category:Wong_Tai_Sin_Temple,_Hong_Kong"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "啬色园黄大仙祠古建筑群 — Architectural & Footprint Verification (way/264462813)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Wong_Tai_Sin_Temple,_Hong_Kong",

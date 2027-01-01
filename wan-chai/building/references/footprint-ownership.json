@@ -1,0 +1,27 @@
+{
+  "source": "raw-sources/hong-kong/wan-chai/osm.zip",
+  "sourceSHA256": "058ca8f67e6cfee1b06cb7a6fa0979db1e4c87ec2bee948733593c70e8a27fa6",
+  "removed": [
+    {
+      "source": "way/404911531",
+      "reason": "same-shaft",
+      "retainedBy": "18183385"
+    },
+    {
+      "source": "way/404911532",
+      "reason": "same-shaft",
+      "retainedBy": "18183384"
+    },
+    {
+      "source": "way/200238688",
+      "reason": "same-shaft",
+      "retainedBy": "107497701"
+    },
+    {
+      "source": "way/1064828772",
+      "reason": "member",
+      "retainedBy": "way/27087018"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district wan-chai --apply"
+}

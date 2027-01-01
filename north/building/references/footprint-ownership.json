@@ -1,0 +1,12 @@
+{
+  "source": "raw-sources/hong-kong/north/osm.zip",
+  "sourceSHA256": "65e279dc745f4e86b4700dc73863dc53f53388dba9559eb99b84c0b617d9b6aa",
+  "removed": [
+    {
+      "source": "way/1298784947",
+      "reason": "same-shaft",
+      "retainedBy": "756221062"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district north --apply"
+}

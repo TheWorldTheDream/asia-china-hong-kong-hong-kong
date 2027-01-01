@@ -1,6 +1,6 @@
 {
   "schemaVersion": "theworld.region/v1",
-  "buildId": "v6-50c105cea0ea",
+  "buildId": "v6-e06f0b263201",
   "id": "asia/china/hong-kong/hong-kong/islands",
   "adcode": "810018",
   "name": "离岛区（大屿山 · 香港国际机场赤鱲角 · 东涌 · 南丫岛）",
@@ -107,21 +107,25 @@
       810.22
     ],
     "bytes": {
-      "terrainLow": 535140,
-      "terrainMid": 3645956,
-      "water": 1950544,
+      "terrainLow": 1443884,
+      "terrainMid": 5005796,
+      "water": 1676792,
       "roads": 2488516,
       "buildingsLow": 8720604,
       "buildingsMid": 15369852
     },
     "triangles": {
-      "terrainLow": 15470,
-      "terrainMid": 106594,
-      "water": 60829,
+      "terrainLow": 42123,
+      "terrainMid": 146629,
+      "water": 40175,
       "roads": 35286,
       "buildingsLow": 93935,
       "buildingsMid": 204625
-    }
+    },
+    "recentPhotoVerifiedLandmarksCount": 0,
+    "recentPhotoVerifiedBuildingCount": 0,
+    "legacyPhotoAuditPendingCount": 1,
+    "proceduralLandmarksCount": 285
   },
   "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
   "attribution": [
@@ -132,10 +136,24 @@
       "notes": "Administrative boundaries, coastlines, roads, waterways, and 4,800 building footprints."
     },
     {
-      "name": "Mapzen / AWS Open Data Terrain Tiles (SRTM / GMTED / ETOPO1)",
-      "license": "CC-BY-4.0 / Public Domain Open Data",
+      "name": "Mapzen Terrain Tiles on AWS Open Data (Terrarium z13)",
       "url": "https://registry.opendata.aws/terrain-tiles/",
-      "notes": "Zoom-13 (~15m) elevation raster resampled to orthometric ENU terrain."
+      "source": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/{x}/{y}.png",
+      "license": "Public domain (USGS SRTM and GMTED2010, NOAA ETOPO1)",
+      "licenseUrl": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+      "zoom": 13,
+      "tilePixelSpacingApproxM": 17.69,
+      "gridSize": [
+        380,
+        312
+      ],
+      "gridSpacingApproxM": [
+        131.47,
+        73.82
+      ],
+      "verticalDatum": "Unverified for local tiles. No geoid or tide-datum transformation applied.",
+      "notes": "Global SRTM and GMTED2010 courtesy of USGS, ETOPO1 courtesy of NOAA. Source contributions vary by tile. Pixel spacing does not establish survey accuracy. Bilinear resampling at district cell centres and 3×3 outlier rejection. Input clipped to 0.35–2850 m, low water-mask cells below 4.5 m set to 0.45 m, then rounded to 0.01 m. Ground estimated by smoothing, local low-percentile filtering, mapped water and bank constraints. Rendered terrain is an adaptive mesh. No surveyed building, bathymetry or tide heights inferred.",
+      "landCoverMethod": "Classification derived from OpenStreetMap water, roads and buildings, elevation and local vegetation rules."
     },
     {
       "name": "TheWorld Contributors (LoD3 Landmarks & >100m High-Rise Refinement)",
@@ -143,5 +161,29 @@
       "url": "https://github.com/TheWorldTheDream/asia-china-hong-kong-hong-kong",
       "notes": "100% >100m towers (119) and city-representative landmarks refined to LoD3."
     }
-  ]
+  ],
+  "waterModel": {
+    "source": "OpenStreetMap water polygons and open waterways (ODbL-1.0)",
+    "method": "Union of mapped banks preserving holes. Missing open canal or river widths estimated along mapped lines. Raster classes never extend the water boundary.",
+    "mappedAreaM2": 1128322228.16,
+    "surfaceAreaM2": 1128427707.6,
+    "elevationMethod": "Local DEM estimates with gradient-limited connecting reaches. Level lake and reservoir stages use interior samples or a local fallback. TIN shoreline controls and triangle intersection constraints maintain 0.08 m minimum terrain clearance at both LODs. Not bathymetry or live tide.",
+    "stageReferences": {
+      "seaDatumM": 0.0
+    },
+    "rangeM": [
+      0.0,
+      482.7281
+    ],
+    "navigation": {
+      "points": 453,
+      "method": "One continuous mapped river, ferry or configured route using a nominal 52 m inward bank buffer. Heights sampled on the rendered triangles. Empty if no qualifying route."
+    },
+    "shorelineSimplificationM": {
+      "detailed": 3.0,
+      "context": 6.0,
+      "additional": 0.0
+    },
+    "contextMinimumAreaM2": 150
+  }
 }

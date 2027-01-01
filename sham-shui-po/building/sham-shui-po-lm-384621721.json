@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810006-sham-shui-po-lm-384621721",
   "slug": "sham-shui-po-lm-384621721",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/sham-shui-po",
   "adcode": "810006",
   "name": "西頓中心 Saxon Tower",
@@ -10,8 +11,8 @@
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 114.148651,
-    "lat": 22.33661,
+    "lon": 114.1486513,
+    "lat": 22.3366095,
     "baseAltM": 15.25,
     "yawDeg": 0.0,
     "cutoutRadiusM": 0.0,
@@ -22,17 +23,17 @@
   "architecturalAudit": {
     "officialName": "西頓中心 Saxon Tower",
     "officialNameEn": "Saxon Tower",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 130.0,
+    "architect": "未核实",
     "architecturalHeightM": 136.8,
-    "floors": 35,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "OSM building:levels-derived estimate; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 36.8m × 高 136.8m，绝无单侧背向剔除空洞）",
-      "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+      "OSM way/384621721 mapped exterior outline and any courtyard holes retained; height 136.80m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/36). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,57 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/384621721",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/way/384621721"
     ],
-    "photoReferences": [
-      {
-        "title": "西頓中心 Saxon Tower — Architectural & Footprint Verification (way/384621721)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/way/384621721",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 西頓中心 Saxon Tower at (114.14865°E, 22.33661°N), height 136.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "西頓中心 Saxon Tower — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 西頓中心 Saxon Tower.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/sham-shui-po-lm-384621721.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/sham-shui-po/landmarks/sham-shui-po-lm-384621721.glb",
-    "sha256": "14250b0c2bc1b908161e8e7b6a0ea791398b3c68bb44fdaa23b490e944db151a",
-    "bytes": 90476,
-    "vertices": 1536,
-    "triangles": 2150,
-    "primitives": 10,
+    "sha256": "48efee56f4155a2050cace5da3f5b7c92d5931e9d0684a197e39b4b17f994284",
+    "bytes": 21104,
+    "vertices": 428,
+    "triangles": 212,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_gold",
       "mat_glass_clear_structural",
-      "mat_metal_champagne_bronze",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; commercial_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:23:37Z"
+    "verifiedAt": "2027-01-01T01:54:11Z"
   }
 }

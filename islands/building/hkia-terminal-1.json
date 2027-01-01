@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810018-hkia-terminal-1",
   "slug": "hkia-terminal-1",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/hong-kong/hong-kong/islands",
   "adcode": "810018",
   "name": "香港国际机场一号客运大楼及航空交通控制塔",
@@ -50,7 +51,9 @@
       "https://www.openstreetmap.org/way/772085062",
       "https://commons.wikimedia.org/wiki/Category:Hong_Kong_International_Airport_Terminal_1"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "香港国际机场一号客运大楼及航空交通控制塔 — Architectural & Footprint Verification (way/772085062)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Hong_Kong_International_Airport_Terminal_1",

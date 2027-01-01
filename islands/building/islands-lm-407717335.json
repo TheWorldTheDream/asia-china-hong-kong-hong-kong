@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810018-islands-lm-407717335",
   "slug": "islands-lm-407717335",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/islands",
   "adcode": "810018",
   "name": "Caribbean Coast Phase I Club House",
-  "nameEn": "Islands Urban Landmark (407717335)",
-  "category": "commercial_landmark",
+  "nameEn": "Building 407717335",
+  "category": "masonry_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.950898,
-    "lat": 22.293999,
+    "lon": 113.9508984,
+    "lat": 22.2939987,
     "baseAltM": 10.72,
     "yawDeg": 0.0,
     "cutoutRadiusM": 0.0,
@@ -21,18 +22,18 @@
   },
   "architecturalAudit": {
     "officialName": "Caribbean Coast Phase I Club House",
-    "officialNameEn": "Islands Urban Landmark (407717335)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 33.8,
+    "officialNameEn": "Building 407717335",
+    "architect": "未核实",
     "architecturalHeightM": 35.6,
-    "floors": 9,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "Retained previous compiler estimate; no mapped reliable architectural height.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（78.8m × 57.1m）与高度（35.6m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/407717335 mapped exterior outline and any courtyard holes retained; height 35.60m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 5/10). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,59 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/407717335",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/way/407717335"
     ],
-    "photoReferences": [
-      {
-        "title": "Caribbean Coast Phase I Club House — Architectural & Footprint Verification (way/407717335)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/way/407717335",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified Caribbean Coast Phase I Club House at (113.95090°E, 22.29400°N), height 35.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "Caribbean Coast Phase I Club House — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for Caribbean Coast Phase I Club House.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/islands-lm-407717335.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/islands/landmarks/islands-lm-407717335.glb",
-    "sha256": "56f0ff832f72c4375e04c79100ae050aaec65da3c28c5b856d612dbf834c98c9",
-    "bytes": 91140,
-    "vertices": 1918,
-    "triangles": 1046,
-    "primitives": 12,
+    "sha256": "51fa8f1eb66838f7867b1c49a360970898bb33d0f4b8cfe812ed1d74f877fabc",
+    "bytes": 31024,
+    "vertices": 690,
+    "triangles": 338,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_charcoal",
       "mat_glass_clear_structural",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (commercial_landmark OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:23:37Z"
+    "verifiedAt": "2027-01-01T01:54:08Z"
   }
 }

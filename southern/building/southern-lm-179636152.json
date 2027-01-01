@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810004-southern-lm-179636152",
   "slug": "southern-lm-179636152",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/southern",
   "adcode": "810004",
-  "name": "南区109米超高层地标 (179636152)",
-  "nameEn": "Southern 109m High-Rise (179636152)",
+  "name": "southern 建筑 (179636152)",
+  "nameEn": "Building 179636152",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 114.146188,
-    "lat": 22.248444,
+    "lat": 22.2484442,
     "baseAltM": 11.45,
     "yawDeg": 0.0,
     "cutoutRadiusM": 0.0,
@@ -20,19 +21,19 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "南区109米超高层地标 (179636152)",
-    "officialNameEn": "Southern 109m High-Rise (179636152)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 103.4,
+    "officialName": "southern 建筑 (179636152)",
+    "officialNameEn": "Building 179636152",
+    "architect": "未核实",
     "architecturalHeightM": 108.8,
-    "floors": 28,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "OSM building:levels-derived estimate; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（83.0m × 36.2m）与高度（108.8m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/179636152 mapped exterior outline and any courtyard holes retained; height 108.80m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/34). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,60 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/179636152",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/way/179636152"
     ],
-    "photoReferences": [
-      {
-        "title": "南区109米超高层地标 (179636152) — Architectural & Footprint Verification (way/179636152)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/way/179636152",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 南区109米超高层地标 (179636152) at (114.14619°E, 22.24844°N), height 108.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "南区109米超高层地标 (179636152) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 南区109米超高层地标 (179636152).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/southern-lm-179636152.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/southern/landmarks/southern-lm-179636152.glb",
-    "sha256": "e6fbe423d89bf7ce1af8ee8ca799ab3827b3a7206186454c78d37c3d6e6a0065",
-    "bytes": 235312,
-    "vertices": 5663,
-    "triangles": 2932,
-    "primitives": 13,
+    "sha256": "5c8c784d0b7dbbe28df648dbbe28d66e43db8ee6edf99e9fedc901cacb9f13cd",
+    "bytes": 21104,
+    "vertices": 428,
+    "triangles": 212,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_sky",
       "mat_glass_clear_structural",
-      "mat_metal_anodized_silver",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; masonry_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:23:37Z"
+    "verifiedAt": "2027-01-01T01:54:11Z"
   }
 }

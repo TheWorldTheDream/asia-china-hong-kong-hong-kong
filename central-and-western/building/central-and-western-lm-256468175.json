@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810001-central-and-western-lm-256468175",
   "slug": "central-and-western-lm-256468175",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/central-and-western",
   "adcode": "810001",
   "name": "浚峰 The Hudson",
@@ -10,8 +11,8 @@
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 114.127175,
-    "lat": 22.281578,
+    "lon": 114.1271754,
+    "lat": 22.2815779,
     "baseAltM": 37.69,
     "yawDeg": 90.0,
     "cutoutRadiusM": 0.0,
@@ -22,17 +23,17 @@
   "architecturalAudit": {
     "officialName": "浚峰 The Hudson",
     "officialNameEn": "The Hudson",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 103.4,
+    "architect": "未核实",
     "architecturalHeightM": 108.8,
-    "floors": 28,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "OSM building:levels-derived estimate; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "现代高层阳台住宅塔楼（高 108.8m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
-      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+      "OSM way/256468175 mapped exterior outline and any courtyard holes retained; height 108.80m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/34). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/256468175",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/way/256468175"
     ],
-    "photoReferences": [
-      {
-        "title": "浚峰 The Hudson — Architectural & Footprint Verification (way/256468175)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/way/256468175",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 浚峰 The Hudson at (114.12718°E, 22.28158°N), height 108.8m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "浚峰 The Hudson — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 浚峰 The Hudson.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/central-and-western-lm-256468175.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/central-and-western/landmarks/central-and-western-lm-256468175.glb",
-    "sha256": "0c976e2319ec5b6251506f129228dc3eb9fa1937c34dfdbe30ebdba3655fad75",
-    "bytes": 38724,
-    "vertices": 542,
-    "triangles": 358,
-    "primitives": 11,
+    "sha256": "0b65719183dd9487ee164cdac8505fec5d6d601cad085567ce3fd1673e51da23",
+    "bytes": 21144,
+    "vertices": 428,
+    "triangles": 212,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_balcony",
-      "mat_glass_curtain_sky",
-      "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; residential_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:26:34Z"
+    "verifiedAt": "2027-01-01T01:54:06Z"
   }
 }

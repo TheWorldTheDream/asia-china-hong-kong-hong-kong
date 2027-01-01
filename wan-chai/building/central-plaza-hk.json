@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810002-central-plaza-hk",
   "slug": "central-plaza-hk",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/hong-kong/hong-kong/wan-chai",
   "adcode": "810002",
   "name": "中环广场",
@@ -47,7 +48,9 @@
       "https://commons.wikimedia.org/wiki/Category:Central_Plaza,_Hong_Kong",
       "https://www.skyscrapercenter.com/building/central-plaza/245"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "中环广场 — Architectural & Footprint Verification (way/27087018)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Central_Plaza,_Hong_Kong",

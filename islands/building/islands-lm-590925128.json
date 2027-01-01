@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810018-islands-lm-590925128",
   "slug": "islands-lm-590925128",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/islands",
   "adcode": "810018",
   "name": "東涌東站 Tung Chung East Station",
   "nameEn": "Tung Chung East Station",
-  "category": "civic_hub",
+  "category": "industrial_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.958644,
-    "lat": 22.297244,
+    "lon": 113.9586444,
+    "lat": 22.2972436,
     "baseAltM": 11.1,
     "yawDeg": 0.0,
     "cutoutRadiusM": 0.0,
@@ -22,17 +23,17 @@
   "architecturalAudit": {
     "officialName": "東涌東站 Tung Chung East Station",
     "officialNameEn": "Tung Chung East Station",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 41.3,
+    "architect": "未核实",
     "architecturalHeightM": 43.5,
-    "floors": 11,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "Retained previous compiler estimate; no mapped reliable architectural height.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "大跨度双曲波浪悬挑屋盖交通/文化枢纽（238.9m × 119.1m × 43.5m）",
-      "四周 0.52m 真三维内凹结构玻璃幕墙柱廊 + 连续法线双曲金属/PTFE 屋面与天际线光带"
+      "OSM way/590925128 mapped exterior outline and any courtyard holes retained; height 43.50m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 9/9). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,56 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/590925128",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/way/590925128"
     ],
-    "photoReferences": [
-      {
-        "title": "東涌東站 Tung Chung East Station — Architectural & Footprint Verification (way/590925128)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/way/590925128",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 東涌東站 Tung Chung East Station at (113.95864°E, 22.29724°N), height 43.5m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "東涌東站 Tung Chung East Station — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 東涌東站 Tung Chung East Station.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/islands-lm-590925128.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/islands/landmarks/islands-lm-590925128.glb",
-    "sha256": "a1d18f1919aadf671f408045e6534782d571e129563a9a03ee0932e7460f6ec1",
-    "bytes": 168156,
-    "vertices": 3826,
-    "triangles": 2660,
-    "primitives": 9,
+    "sha256": "daf55405a3bf20ccf57e6a2043dc0a6c6903cfc701307d1574ac7c394dc18e99",
+    "bytes": 19856,
+    "vertices": 396,
+    "triangles": 196,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
       "mat_glass_clear_structural",
-      "mat_metal_anodized_silver",
-      "mat_shell_ptfe_perforated",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary"
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (civic_hub OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; industrial_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:23:37Z"
+    "verifiedAt": "2027-01-01T01:54:08Z"
   }
 }

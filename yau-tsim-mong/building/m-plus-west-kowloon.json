@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810005-m-plus-west-kowloon",
   "slug": "m-plus-west-kowloon",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/yau-tsim-mong",
   "adcode": "810005",
   "name": "西九文化区 M+ 视觉文化博物馆",
@@ -46,7 +47,9 @@
       "https://www.openstreetmap.org/way/549702815",
       "https://commons.wikimedia.org/wiki/Category:M%2B"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "西九文化区 M+ 视觉文化博物馆 — Architectural & Footprint Verification (way/549702815)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:M%2B",

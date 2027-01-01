@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810011-tsing-ma-bridge",
   "slug": "tsing-ma-bridge",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/hong-kong/hong-kong/tsuen-wan",
   "adcode": "810011",
   "name": "青马大桥",
@@ -42,7 +43,9 @@
       "https://www.openstreetmap.org/way/100000",
       "https://commons.wikimedia.org/wiki/Category:Tsing_Ma_Bridge"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "青马大桥 — Architectural & Footprint Verification (way/100000)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Tsing_Ma_Bridge",

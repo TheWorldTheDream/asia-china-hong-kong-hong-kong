@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810007-kai-tak-main-stadium",
   "slug": "kai-tak-main-stadium",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/kowloon-city",
   "adcode": "810007",
   "name": "启德体育园主场馆",
@@ -45,7 +46,9 @@
       "https://www.openstreetmap.org/way/609099609",
       "https://commons.wikimedia.org/wiki/Category:Kai_Tak_Sports_Park"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "启德体育园主场馆 — Architectural & Footprint Verification (way/609099609)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Kai_Tak_Sports_Park",

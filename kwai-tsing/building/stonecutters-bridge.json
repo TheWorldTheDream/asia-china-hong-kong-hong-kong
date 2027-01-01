@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810010-stonecutters-bridge",
   "slug": "stonecutters-bridge",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/kwai-tsing",
   "adcode": "810010",
   "name": "昂船洲大桥",
@@ -42,7 +43,9 @@
       "https://www.openstreetmap.org/way/100000",
       "https://commons.wikimedia.org/wiki/Category:Stonecutters_Bridge"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "昂船洲大桥 — Architectural & Footprint Verification (way/100000)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Stonecutters_Bridge",

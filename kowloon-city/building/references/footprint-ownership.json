@@ -1,0 +1,22 @@
+{
+  "source": "raw-sources/hong-kong/kowloon-city/osm.zip",
+  "sourceSHA256": "b55c48e1d33497d44980e342cab737e2db52c63accade4e3c090adb60d9e2447",
+  "removed": [
+    {
+      "source": "relation/180412871",
+      "reason": "same-shaft",
+      "retainedBy": "1315343985"
+    },
+    {
+      "source": "way/4287035961",
+      "reason": "same-shaft",
+      "retainedBy": "151396658"
+    },
+    {
+      "source": "way/4287035962",
+      "reason": "same-shaft",
+      "retainedBy": "151396656"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district kowloon-city --apply"
+}

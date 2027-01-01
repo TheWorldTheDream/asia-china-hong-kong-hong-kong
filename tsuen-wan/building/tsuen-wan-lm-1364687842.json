@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810011-tsuen-wan-lm-1364687842",
   "slug": "tsuen-wan-lm-1364687842",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/tsuen-wan",
   "adcode": "810011",
   "name": "第2座",
-  "nameEn": "Tsuen Wan Urban Landmark (1364687842)",
-  "category": "cylindrical_tower",
+  "nameEn": "Building 1364687842",
+  "category": "commercial_procedural",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 114.116078,
-    "lat": 22.36579,
+    "lon": 114.1160779,
+    "lat": 22.3657897,
     "baseAltM": 16.92,
     "yawDeg": 0.0,
     "cutoutRadiusM": 0.0,
@@ -21,18 +22,18 @@
   },
   "architecturalAudit": {
     "officialName": "第2座",
-    "officialNameEn": "Tsuen Wan Urban Landmark (1364687842)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 90.2,
+    "officialNameEn": "Building 1364687842",
+    "architect": "未核实",
     "architecturalHeightM": 95.0,
-    "floors": 24,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "OSM building:levels-derived estimate; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "360° 外向法线校验圆柱渐收玻璃幕墙摩天楼（直径 35.0m × 高 95.0m，绝无单侧背向剔除空洞）",
-      "环形商业裙房 + 多道金属避难层环箍 + 折面玻璃塔冠与夜景环形光晕"
+      "OSM way/1364687842 mapped exterior outline and any courtyard holes retained; height 95.00m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 11/25). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,57 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/1364687842",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/way/1364687842"
     ],
-    "photoReferences": [
-      {
-        "title": "第2座 — Architectural & Footprint Verification (way/1364687842)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/way/1364687842",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 第2座 at (114.11608°E, 22.36579°N), height 95.0m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "第2座 — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 第2座.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/tsuen-wan-lm-1364687842.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/tsuen-wan/landmarks/tsuen-wan-lm-1364687842.glb",
-    "sha256": "8778808765c5d6bf48659607f658d0071f23fe856b1c2657f5109a605f767845",
-    "bytes": 79976,
-    "vertices": 1328,
-    "triangles": 1832,
-    "primitives": 10,
+    "sha256": "7ff58d6935cf29a460d9d8fa41c893cab3f65a1a4d01df5898f01646a711cffe",
+    "bytes": 21072,
+    "vertices": 428,
+    "triangles": 212,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_sky",
       "mat_glass_clear_structural",
-      "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_primary"
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (cylindrical_tower OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; commercial_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:23:37Z"
+    "verifiedAt": "2027-01-01T01:54:15Z"
   }
 }

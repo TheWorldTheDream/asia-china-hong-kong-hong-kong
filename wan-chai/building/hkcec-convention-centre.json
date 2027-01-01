@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810002-hkcec-convention-centre",
   "slug": "hkcec-convention-centre",
-  "tier": "LoD3-Hero",
+  "tier": "LoD3-Unverified",
+  "qualityStatus": "legacy-unverified",
   "regionId": "asia/china/hong-kong/hong-kong/wan-chai",
   "adcode": "810002",
   "name": "香港会议展览中心新翼及金紫荆广场",
@@ -46,7 +47,9 @@
       "https://www.openstreetmap.org/way/26490011",
       "https://commons.wikimedia.org/wiki/Category:Hong_Kong_Convention_and_Exhibition_Centre"
     ],
-    "photoReferences": [
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "unresolvedPhotoReferences": [
       {
         "title": "香港会议展览中心新翼及金紫荆广场 — Architectural & Footprint Verification (way/26490011)",
         "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Hong_Kong_Convention_and_Exhibition_Centre",

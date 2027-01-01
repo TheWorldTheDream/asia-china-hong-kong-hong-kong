@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810002-wan-chai-lm-227077699",
   "slug": "wan-chai-lm-227077699",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/wan-chai",
   "adcode": "810002",
   "name": "E座 Block E",
   "nameEn": "Block E",
-  "category": "residential_highrise",
+  "category": "residential_procedural",
   "location": {
     "crs": "EPSG:4326",
     "lon": 114.185832,
-    "lat": 22.273377,
+    "lat": 22.2733766,
     "baseAltM": 64.93,
     "yawDeg": 269.19,
     "cutoutRadiusM": 0.0,
@@ -22,17 +23,17 @@
   "architecturalAudit": {
     "officialName": "E座 Block E",
     "officialNameEn": "Block E",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 94.2,
+    "architect": "未核实",
     "architecturalHeightM": 99.2,
-    "floors": 25,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "OSM building:levels-derived estimate; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "现代高层阳台住宅塔楼（高 99.2m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
-      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+      "OSM way/227077699 mapped exterior outline and any courtyard holes retained; height 99.20m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 4/31). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/227077699",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/way/227077699"
     ],
-    "photoReferences": [
-      {
-        "title": "E座 Block E — Architectural & Footprint Verification (way/227077699)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/way/227077699",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified E座 Block E at (114.18583°E, 22.27338°N), height 99.2m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "E座 Block E — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for E座 Block E.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/wan-chai-lm-227077699.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/wan-chai/landmarks/wan-chai-lm-227077699.glb",
-    "sha256": "124d71260a9ecb5349d0875bf85ce3e384b0a3e7f01e7a5c8188d209c2271b9f",
-    "bytes": 37896,
-    "vertices": 522,
-    "triangles": 348,
-    "primitives": 11,
+    "sha256": "56dddc65423e1a29ce575f787d0f614c8233614736cbf627e9c805f4b1e8cb71",
+    "bytes": 28196,
+    "vertices": 616,
+    "triangles": 300,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_modern",
-      "mat_glass_curtain_sky",
-      "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; residential_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:23:37Z"
+    "verifiedAt": "2027-01-01T01:54:14Z"
   }
 }

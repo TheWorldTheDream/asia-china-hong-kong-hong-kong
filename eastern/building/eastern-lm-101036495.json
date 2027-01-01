@@ -2,16 +2,17 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810003-eastern-lm-101036495",
   "slug": "eastern-lm-101036495",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/eastern",
   "adcode": "810003",
-  "name": "东区122米超高层地标 (101036495)",
-  "nameEn": "Eastern 122m High-Rise (101036495)",
+  "name": "eastern 建筑 (101036495)",
+  "nameEn": "Building 101036495",
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
     "lon": 114.237965,
-    "lat": 22.260603,
+    "lat": 22.2606028,
     "baseAltM": 51.53,
     "yawDeg": -93.93,
     "cutoutRadiusM": 0.0,
@@ -20,19 +21,19 @@
     ]
   },
   "architecturalAudit": {
-    "officialName": "东区122米超高层地标 (101036495)",
-    "officialNameEn": "Eastern 122m High-Rise (101036495)",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 115.5,
+    "officialName": "eastern 建筑 (101036495)",
+    "officialNameEn": "Building 101036495",
+    "architect": "未核实",
     "architecturalHeightM": 121.6,
-    "floors": 31,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "OSM building:levels-derived estimate; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "现代高层阳台住宅塔楼（高 121.6m · 首层商业底商裙房 + 立体转角石材壁柱 + 多层水平阳台挑板）",
-      "配备屋顶采光构架与柔和暖色天际线冠顶灯带"
+      "OSM way/101036495 mapped exterior outline and any courtyard holes retained; height 121.60m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 3/38). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,58 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/101036495",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/way/101036495"
     ],
-    "photoReferences": [
-      {
-        "title": "东区122米超高层地标 (101036495) — Architectural & Footprint Verification (way/101036495)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/way/101036495",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 东区122米超高层地标 (101036495) at (114.23797°E, 22.26060°N), height 121.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "东区122米超高层地标 (101036495) — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 东区122米超高层地标 (101036495).",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/eastern-lm-101036495.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/eastern/landmarks/eastern-lm-101036495.glb",
-    "sha256": "5b762457585e4248a6e22d7bb55cd05f70b5f57ec8365d487adb70413c642286",
-    "bytes": 39392,
-    "vertices": 562,
-    "triangles": 368,
-    "primitives": 11,
+    "sha256": "1a68b7407a72478a9ebee596092950d6b88f2dd0770181b6c3910bd0a345ab87",
+    "bytes": 36968,
+    "vertices": 848,
+    "triangles": 412,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_facade_residential_modern",
-      "mat_glass_curtain_sky",
-      "mat_metal_anodized_silver",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_glass_clear_structural",
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (residential_highrise OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; residential_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:23:37Z"
+    "verifiedAt": "2027-01-01T01:54:06Z"
   }
 }

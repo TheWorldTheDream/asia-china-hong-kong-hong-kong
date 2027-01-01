@@ -1,0 +1,27 @@
+{
+  "source": "raw-sources/hong-kong/yau-tsim-mong/osm.zip",
+  "sourceSHA256": "af00e0f6834851d3c9d306c8559e02f8aeb42eea7699081460d54fbc477626d0",
+  "removed": [
+    {
+      "source": "relation/222821821",
+      "reason": "same-shaft",
+      "retainedBy": "25608721"
+    },
+    {
+      "source": "relation/222821822",
+      "reason": "same-shaft",
+      "retainedBy": "200726114"
+    },
+    {
+      "source": "relation/204612111",
+      "reason": "same-shaft",
+      "retainedBy": "1500261130"
+    },
+    {
+      "source": "relation/204612112",
+      "reason": "same-shaft",
+      "retainedBy": "1500261134"
+    }
+  ],
+  "command": "python pipeline/repair_china_footprints.py --district yau-tsim-mong --apply"
+}

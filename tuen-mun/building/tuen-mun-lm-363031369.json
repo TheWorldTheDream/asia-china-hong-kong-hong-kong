@@ -2,7 +2,8 @@
   "schemaVersion": "theworld.building-provenance/v1",
   "buildingId": "cn-810012-tuen-mun-lm-363031369",
   "slug": "tuen-mun-lm-363031369",
-  "tier": "LoD3-Hero",
+  "tier": "LoD2-Enhanced",
+  "qualityStatus": "procedural",
   "regionId": "asia/china/hong-kong/hong-kong/tuen-mun",
   "adcode": "810012",
   "name": "滙賢一號·雋峰 One Vista Summit",
@@ -10,8 +11,8 @@
   "category": "skyscraper",
   "location": {
     "crs": "EPSG:4326",
-    "lon": 113.971464,
-    "lat": 22.393473,
+    "lon": 113.9714641,
+    "lat": 22.3934728,
     "baseAltM": 14.55,
     "yawDeg": 2.98,
     "cutoutRadiusM": 0.0,
@@ -22,17 +23,17 @@
   "architecturalAudit": {
     "officialName": "滙賢一號·雋峰 One Vista Summit",
     "officialNameEn": "One Vista Summit",
-    "architect": "OpenStreetMap 实测足迹与现代城市建筑形制校准",
-    "structuralHeightM": 97.5,
+    "architect": "未核实",
     "architecturalHeightM": 102.6,
-    "floors": 26,
-    "structuralSystem": "三维内凹窗框幕墙 + 商业/礼仪裙房 + 屋顶退台塔冠 + 4 通道共享 PBR 材质",
+    "heightSource": "OSM building:levels-derived estimate; independent architectural measurement pending.",
+    "structuralSystem": "原型建筑结构未核验；由实际OSM足迹和来源高度生成程序化几何体量。",
     "keyFeaturesVerified": [
-      "基于 OSM 实测基底（54.4m × 18.7m）与高度（102.6m）精雕三维内凹窗框幕墙、商业裙房、避难层与塔冠构件",
-      "绑定全局 `/materials/` 4 通道 PBR 材质并支持四模式动态天际线夜景灯效"
+      "OSM way/363031369 mapped exterior outline and any courtyard holes retained; height 102.60m.",
+      "Deterministic typological window strips, recessed glazing and piers (rendered floor grouping 7/27). Individual facade, roof type, entrances, structure and lighting are unverified.",
+      "Compact context rendition uses topology-preserving 0.15m simplification only when area change is within 1%."
     ],
     "nightLighting": {
-      "signature": "天际线冠部轮廓灯 + 幕墙内透 + 首层商业/门廊暖光",
+      "signature": "通用低强度玻璃光感，实际楼宇灯光未核验。",
       "supportedModes": [
         "daily",
         "asian_games",
@@ -41,59 +42,33 @@
       ]
     },
     "referenceSources": [
-      "https://www.openstreetmap.org/way/363031369",
-      "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-      "https://www.skyscrapercenter.com/city/hong-kong"
+      "https://www.openstreetmap.org/way/363031369"
     ],
-    "photoReferences": [
-      {
-        "title": "滙賢一號·雋峰 One Vista Summit — Architectural & Footprint Verification (way/363031369)",
-        "descriptionUrl": "https://commons.wikimedia.org/wiki/Category:Skyline_of_Hong_Kong",
-        "sourceUrl": "https://www.openstreetmap.org/way/363031369",
-        "license": "ODbL-1.0 / CC-BY-SA-4.0 (Reference-Only Inspection)",
-        "discoveryMode": "architecturalAndGeospatialAudit",
-        "observation": "Verified 滙賢一號·雋峰 One Vista Summit at (113.97146°E, 22.39347°N), height 102.6m: 3D massing, recessed curtain-wall/facade bays, podium entry, and roof crown modeled using shared image-free 4-channel PBR materials.",
-        "usage": "Reference-only architectural/geospatial verification; zero photographic pixels embedded in GLB."
-      },
-      {
-        "title": "滙賢一號·雋峰 One Vista Summit — Supplemental Architectural Reference #2",
-        "descriptionUrl": "https://www.skyscrapercenter.com/city/hong-kong",
-        "license": "Public Architectural / Wikimedia Documentation (Reference-Only)",
-        "observation": "Supplemental elevation, crown silhouette, and facade proportion reference for 滙賢一號·雋峰 One Vista Summit.",
-        "usage": "Reference-only inspection; no external textures redistributed."
-      }
-    ]
+    "photoReferences": [],
+    "recentPhotoVerified": false,
+    "modelingNotes": "程序化窗格、墙材及屋面为近似，包含实际源足迹孔洞与贴地基础。实际立面、屋面、结构、入口、灯光须个别照片复核。"
   },
   "modelArtifact": {
     "file": "landmarks/tuen-mun-lm-363031369.glb",
     "regionPath": "asia/china/hong-kong/hong-kong/tuen-mun/landmarks/tuen-mun-lm-363031369.glb",
-    "sha256": "614f9a24742da49214f0f9d477f42048b7e9ff92703901dd95c9365636902cc4",
-    "bytes": 204012,
-    "vertices": 4863,
-    "triangles": 2532,
-    "primitives": 12,
+    "sha256": "42ad5204b02630367d536c4b291c69bce3da1fe4039997f1d84fc662b619bda6",
+    "bytes": 23368,
+    "vertices": 488,
+    "triangles": 240,
+    "primitives": 3,
     "materialSlots": [
-      "mat_stone_granite_plaza",
-      "mat_stone_travertine_warm",
-      "mat_facade_office_stone",
       "mat_concrete_architectural",
-      "mat_facade_retail_podium",
-      "mat_glass_curtain_gold",
       "mat_glass_clear_structural",
-      "mat_metal_champagne_bronze",
-      "mat_steel_structural_dark",
-      "mat_wood_timber_traditional",
-      "mat_foliage_canopy_lush",
-      "mat_led_accent_secondary"
+      "mat_concrete_architectural"
     ],
     "generator": "TheWorld Multi-Engine PBR glTF Pipeline v3.0"
   },
   "provenance": {
     "author": "TheWorld Hong Kong SAR Subagent",
-    "generator": "pipeline/city_builder_common.py (supertall_skyscraper OSM-Calibrated LoD3)",
+    "generator": "pipeline/city_builder_common.py (source polygon LoD2+; commercial_procedural compact-HK)",
     "skill": ".agent/skills/craft-landmark-lod3/SKILL.md",
     "license": "TheWorld-Reciprocal-1.0 (PolyForm-Noncommercial-1.0.0 + CC-BY-NC-SA-4.0 / >=50%-City Commercial Grant · Universal Attribution Required)",
     "commercialUsePolicy": "Unlocked upon completing >=50% of 1 Qualifying City (see LICENSE-COMMERCIAL-RECIPROCITY.md)",
-    "verifiedAt": "2026-12-31T17:23:37Z"
+    "verifiedAt": "2027-01-01T01:54:17Z"
   }
 }
